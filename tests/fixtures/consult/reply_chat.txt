@@ -1,0 +1,16 @@
+Here are the candidates as requested:
+
+```json
+{
+  "structures": [
+    {"smiles": "OC(=O)/C=C\c1ccccc1", "name": "(Z)-Cinnamic acid", "explains": "1H 6.94 d and 5.94 d, J 12.6"},
+    {"smiles": "O=Cc1ccccc1", "name": "Benzaldehyde", "explains": "1H 10.01 s"},
+    {"smiles": "OC(=O)c1ccccc1", "name": "Benzoic   acid", "explains": "1H 8.08 m"},
+    {"smiles": "C1=CC=CC=C1(", "name": "Broken ring", "explains": "nothing"},
+    {"smiles": "[Na+].[O-]C(=O)c1ccccc1", "name": "Sodium benzoate", "explains": "1H 7.87 m"},
+    {"smiles": "c1ccccc1C(=O)O", "name": "Benzoic acid again", "explains": "1H 8.08 m"}
+  ]
+}
+```
+
+Let me know if you would like me to rank these against the spectrum.

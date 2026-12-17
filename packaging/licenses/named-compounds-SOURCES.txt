@@ -1,0 +1,21 @@
+Sources of the table of common compounds (src/reactionnmr/data/named_compounds.zip)
+
+The structure search finds compounds by name, abbreviation and CAS number in a table built on 2026-11-22
+from two sources. Neither license asks for credit; the sources are listed here so that
+the table can be traced and rebuilt.
+
+Wikidata (https://www.wikidata.org)
+  Items with a CAS registry number (P231) and at least one Wikipedia article: CAS number, InChIKey, SMILES, English
+  label and aliases, number of Wikipedia articles. Fetched 2026-11-22 from the Wikidata Query Service in ten pages
+  (by the CAS number's last digit); the query and each page's SHA-256 are in provenance.json inside the table.
+  License: CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/).
+
+EPA DSSTox, CompTox Chemicals Dashboard data (https://comptox.epa.gov/dashboard)
+  DSSTox_CCD_dump_12092025_CSVs.zip (release of 2025-12-09; record doi:10.23645/epacomptox.5588566), fetched
+  2026-11-22, SHA-256 66fc9d4d3bda053ab60ee01e2ff0ed4ba030339588c40711b6939faede6cf4c3: CAS numbers, names and
+  structures, used to check Wikidata's CAS numbers and to add compounds of the app's patent reagent table.
+  License: CC0 1.0 Universal, public domain dedication.
+
+Which compounds are kept: those of the app's patent reagent table, and those with five or more Wikipedia articles.
+The abbreviations chemists type (HATU, LDA, Boc2O) were written by hand for the app (SHORTHAND in
+src/reactionnmr/ui/workbench/name_search.py).

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "Shift Happens: Automatic Structure Elucidation of Crude Reaction Mixtures"
+version: "1.0.0"
+doi: 10.5281/zenodo.25333088
+message: "If you use Shift Happens in your research, please cite this software and the accompanying manuscript."
+type: software
+authors:
+  - family-names: Somers
+    given-names: Nate
+    affiliation: "Department of Chemistry, Massachusetts Institute of Technology"
+repository-code: "https://github.com/ElkinGroup/Shift-Happens"
+url: "https://github.com/ElkinGroup/Shift-Happens"
+license: MIT
+keywords:
+  - NMR spectroscopy
+  - structure elucidation
+  - crude reaction mixtures
+  - cheminformatics
+  - mass spectrometry

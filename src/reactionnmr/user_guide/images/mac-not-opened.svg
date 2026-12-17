@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 300" font-family="-apple-system, 'Helvetica Neue', Arial, sans-serif" role="img" aria-label="Mock-up of the macOS 15 warning: Install Shift Happens Not Opened, with the Done button marked 1">
+  <rect width="560" height="300" fill="#e9e9ee"/>
+  <rect x="150" y="22" width="260" height="250" rx="14" fill="#fbfbfd" stroke="#c9c9d0"/>
+  <rect x="254" y="40" width="52" height="52" rx="12" fill="#2f6fb0"/>
+  <text x="280" y="74" font-size="22" fill="#fff" text-anchor="middle" font-weight="700">SH</text>
+  <text x="280" y="118" font-size="13" font-weight="700" text-anchor="middle">“Install Shift Happens”</text>
+  <text x="280" y="135" font-size="13" font-weight="700" text-anchor="middle">Not Opened</text>
+  <text x="280" y="158" font-size="10.5" fill="#444" text-anchor="middle">Apple could not verify “Install Shift Happens”</text>
+  <text x="280" y="172" font-size="10.5" fill="#444" text-anchor="middle">is free of malware that may harm your Mac</text>
+  <text x="280" y="186" font-size="10.5" fill="#444" text-anchor="middle">or compromise your privacy.</text>
+  <rect x="170" y="202" width="220" height="26" rx="7" fill="#e4e4ea"/>
+  <text x="280" y="219" font-size="12" text-anchor="middle">Move to Trash</text>
+  <rect x="170" y="234" width="220" height="26" rx="7" fill="#2f7bf5"/>
+  <text x="280" y="251" font-size="12" fill="#fff" text-anchor="middle">Done</text>
+  <rect x="166" y="230" width="228" height="34" rx="9" fill="none" stroke="#e0452b" stroke-width="3"/>
+  <circle cx="420" cy="247" r="14" fill="#e0452b"/>
+  <text x="420" y="252" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">1</text>
+  <text x="438" y="252" font-size="11" fill="#b8341f">Click Done</text>
+  <text x="10" y="292" font-size="10" fill="#777">Mock-up drawn for this guide, not a screenshot; the wording on your Mac may differ slightly.</text>
+</svg>

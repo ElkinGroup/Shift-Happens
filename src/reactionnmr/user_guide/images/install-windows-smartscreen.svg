@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 400" width="880" height="400" font-family="Segoe UI, Arial, sans-serif">
+  <!-- A drawing of Windows' own SmartScreen screen (not a capture), in its two states, with the two clicks marked. -->
+  <rect width="880" height="400" fill="#FFFFFF"/>
+  <g transform="translate(16,40)">
+    <text x="0" y="-16" font-size="15" fill="#333333">First: click More info</text>
+    <rect width="410" height="340" fill="#1C5DB0"/>
+    <text x="392" y="26" font-size="16" fill="#FFFFFF" text-anchor="end">&#x2715;</text>
+    <text x="26" y="70" font-size="25" fill="#FFFFFF">Windows protected your PC</text>
+    <text x="26" y="112" font-size="14" fill="#FFFFFF">Microsoft Defender SmartScreen prevented an</text>
+    <text x="26" y="132" font-size="14" fill="#FFFFFF">unrecognized app from starting. Running this app</text>
+    <text x="26" y="152" font-size="14" fill="#FFFFFF">might put your PC at risk.</text>
+    <text x="26" y="186" font-size="14" fill="#FFFFFF" text-decoration="underline">More info</text>
+    <rect x="276" y="282" width="112" height="34" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+    <text x="332" y="304" font-size="14" fill="#FFFFFF" text-anchor="middle">Don't run</text>
+    <ellipse cx="57" cy="181" rx="48" ry="20" fill="none" stroke="#F59E0B" stroke-width="4"/>
+    <circle cx="120" cy="168" r="15" fill="#F59E0B"/>
+    <text x="120" y="174" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">1</text>
+  </g>
+  <g transform="translate(454,40)">
+    <text x="0" y="-16" font-size="15" fill="#333333">Then: click Run anyway</text>
+    <rect width="410" height="340" fill="#1C5DB0"/>
+    <text x="392" y="26" font-size="16" fill="#FFFFFF" text-anchor="end">&#x2715;</text>
+    <text x="26" y="70" font-size="25" fill="#FFFFFF">Windows protected your PC</text>
+    <text x="26" y="112" font-size="14" fill="#FFFFFF">Microsoft Defender SmartScreen prevented an</text>
+    <text x="26" y="132" font-size="14" fill="#FFFFFF">unrecognized app from starting. Running this app</text>
+    <text x="26" y="152" font-size="14" fill="#FFFFFF">might put your PC at risk.</text>
+    <text x="26" y="190" font-size="14" fill="#FFFFFF">App:</text>
+    <text x="110" y="190" font-size="14" fill="#FFFFFF">Install Shift Happens.exe</text>
+    <text x="26" y="212" font-size="14" fill="#FFFFFF">Publisher:</text>
+    <text x="110" y="212" font-size="14" fill="#FFFFFF">Unknown publisher</text>
+    <rect x="152" y="282" width="112" height="34" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+    <text x="208" y="304" font-size="14" fill="#FFFFFF" text-anchor="middle">Run anyway</text>
+    <rect x="276" y="282" width="112" height="34" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+    <text x="332" y="304" font-size="14" fill="#FFFFFF" text-anchor="middle">Don't run</text>
+    <rect x="144" y="274" width="128" height="50" rx="6" fill="none" stroke="#F59E0B" stroke-width="4"/>
+    <circle cx="140" cy="270" r="15" fill="#F59E0B"/>
+    <text x="140" y="276" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">2</text>
+  </g>
+</svg>

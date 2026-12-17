@@ -1,0 +1,1 @@
+{"structures": [{"smiles": "OC(=O)/C=C/c1ccccc1", "name": "(E)-Cinnamic acid", "explains": "1H 6.44 d J 16.0"}, {"smiles": "OC(=O)c1ccccc1", "name": "Benzoic acid", "explains": "1H 8.08 m"}, {"smiles": "COC(C)=O", "name": "Methyl ace

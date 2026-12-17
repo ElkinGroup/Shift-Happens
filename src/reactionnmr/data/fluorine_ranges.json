@@ -1,0 +1,792 @@
+{
+ "source": "assigned 19F spectra of nmrshiftdb2 (nmrshiftdb2 Database License); ranges, medians and counts only",
+ "made": "2026-11-21",
+ "environments": 2085,
+ "structures": 926,
+ "checked_on_carbon_bound": {
+  "inside_range": 1918,
+  "of": 1973,
+  "lookup_median_error": 2.04,
+  "lookup_error_90th_percentile": 14.29,
+  "lookup_by_radius": {
+   "6": {
+    "environments": 235,
+    "median_error": 0.43,
+    "error_90th_percentile": 2.46
+   },
+   "5": {
+    "environments": 173,
+    "median_error": 0.56,
+    "error_90th_percentile": 2.89
+   },
+   "4": {
+    "environments": 333,
+    "median_error": 1.0,
+    "error_90th_percentile": 7.9
+   },
+   "3": {
+    "environments": 612,
+    "median_error": 2.14,
+    "error_90th_percentile": 8.37
+   },
+   "2": {
+    "environments": 511,
+    "median_error": 6.04,
+    "error_90th_percentile": 20.5
+   },
+   "0": {
+    "environments": 109,
+    "median_error": 15.55,
+    "error_90th_percentile": 55.58
+   }
+  },
+  "nearest_of_five": 0.768
+ },
+ "rule": "1st to 99th percentile for 40 records or more, else lowest to highest, widened by 3 ppm; CF on Cl up to CFCl3, the reference of the scale (0 ppm), which is one of its records",
+ "types": {
+  "CF on Br": {
+   "low": -78.1,
+   "high": 10.4,
+   "median": -33.9,
+   "records": 2,
+   "level": "type",
+   "kind": "alkyl F"
+  },
+  "CF on C=O": {
+   "low": -194.0,
+   "high": -152.0,
+   "median": -182.8,
+   "records": 8,
+   "level": "type",
+   "kind": "alkyl F"
+  },
+  "CF on CF": {
+   "low": -205.1,
+   "high": -159.0,
+   "median": -186.9,
+   "records": 34,
+   "level": "type",
+   "kind": "alkyl F"
+  },
+  "CF on Cl": {
+   "low": -138.7,
+   "high": 3.0,
+   "median": -70.5,
+   "records": 41,
+   "level": "type",
+   "kind": "alkyl F"
+  },
+  "CF on H": {
+   "low": -274.9,
+   "high": -268.9,
+   "median": -271.9,
+   "records": 1,
+   "level": "type",
+   "kind": "alkyl F"
+  },
+  "CF on I": {
+   "low": -148.0,
+   "high": -140.0,
+   "median": -144.0,
+   "records": 4,
+   "level": "type",
+   "kind": "alkyl F"
+  },
+  "CF on N": {
+   "low": -175.0,
+   "high": -93.5,
+   "median": -158.2,
+   "records": 5,
+   "level": "type",
+   "kind": "alkyl F"
+  },
+  "CF on O": {
+   "low": -162.9,
+   "high": -53.1,
+   "median": -126.8,
+   "records": 58,
+   "level": "type",
+   "kind": "alkyl F"
+  },
+  "CF on S": {
+   "low": -175.2,
+   "high": -48.8,
+   "median": -158.9,
+   "records": 5,
+   "level": "type",
+   "kind": "alkyl F"
+  },
+  "CF on alkene": {
+   "low": -192.4,
+   "high": -127.8,
+   "median": -169.2,
+   "records": 5,
+   "level": "type",
+   "kind": "alkyl F"
+  },
+  "CF on aryl": {
+   "low": -124.3,
+   "high": -118.3,
+   "median": -121.3,
+   "records": 1,
+   "level": "type",
+   "kind": "alkyl F"
+  },
+  "CF on nothing": {
+   "low": -68.9,
+   "high": -62.9,
+   "median": -65.9,
+   "records": 1,
+   "level": "type",
+   "kind": "alkyl F"
+  },
+  "CF2": {
+   "low": -142.2,
+   "high": -43.1,
+   "median": -108.7,
+   "records": 764,
+   "level": "kind",
+   "kind": "CF2"
+  },
+  "CF2 beside a fluorinated carbon": {
+   "low": -144.1,
+   "high": -94.8,
+   "median": -123.3,
+   "records": 371,
+   "level": "family",
+   "kind": "CF2"
+  },
+  "CF2 on Br": {
+   "low": -71.6,
+   "high": 9.6,
+   "median": -61.4,
+   "records": 12,
+   "level": "type",
+   "kind": "CF2"
+  },
+  "CF2 on C=O": {
+   "low": -131.7,
+   "high": -100.7,
+   "median": -118.3,
+   "records": 23,
+   "level": "type",
+   "kind": "CF2"
+  },
+  "CF2 on CF": {
+   "low": -138.1,
+   "high": -101.6,
+   "median": -123.0,
+   "records": 281,
+   "level": "type",
+   "kind": "CF2"
+  },
+  "CF2 on Cl": {
+   "low": -82.3,
+   "high": -1.9,
+   "median": -62.9,
+   "records": 62,
+   "level": "type",
+   "kind": "CF2"
+  },
+  "CF2 on I": {
+   "low": -68.5,
+   "high": -45.0,
+   "median": -59.0,
+   "records": 12,
+   "level": "type",
+   "kind": "CF2"
+  },
+  "CF2 on N": {
+   "low": -121.2,
+   "high": -26.9,
+   "median": -97.6,
+   "records": 44,
+   "level": "type",
+   "kind": "CF2"
+  },
+  "CF2 on O": {
+   "low": -108.6,
+   "high": -43.6,
+   "median": -84.5,
+   "records": 182,
+   "level": "type",
+   "kind": "CF2"
+  },
+  "CF2 on S": {
+   "low": -120.8,
+   "high": -89.1,
+   "median": -107.4,
+   "records": 24,
+   "level": "type",
+   "kind": "CF2"
+  },
+  "CF2 on alkene": {
+   "low": -126.3,
+   "high": -76.3,
+   "median": -114.5,
+   "records": 18,
+   "level": "type",
+   "kind": "CF2"
+  },
+  "CF2 on alkyl": {
+   "low": -106.8,
+   "high": -84.0,
+   "median": -95.5,
+   "records": 7,
+   "level": "type",
+   "kind": "CF2"
+  },
+  "CF2 on aryl": {
+   "low": -115.4,
+   "high": -83.1,
+   "median": -90.1,
+   "records": 29,
+   "level": "type",
+   "kind": "CF2"
+  },
+  "CF2 on carbon": {
+   "low": -143.4,
+   "high": -83.2,
+   "median": -103.7,
+   "records": 47,
+   "level": "family",
+   "kind": "CF2"
+  },
+  "CF2 with a heteroatom on the carbon": {
+   "low": -122.8,
+   "high": -24.4,
+   "median": -83.0,
+   "records": 346,
+   "level": "family",
+   "kind": "CF2"
+  },
+  "CF2H on C=O": {
+   "low": -130.2,
+   "high": -124.0,
+   "median": -127.1,
+   "records": 2,
+   "level": "type",
+   "kind": "CF2"
+  },
+  "CF2H on CF": {
+   "low": -153.4,
+   "high": -104.5,
+   "median": -137.4,
+   "records": 46,
+   "level": "type",
+   "kind": "CF2"
+  },
+  "CF2H on Cl": {
+   "low": -74.8,
+   "high": -68.8,
+   "median": -71.8,
+   "records": 1,
+   "level": "type",
+   "kind": "CF2"
+  },
+  "CF2H on H": {
+   "low": -151.6,
+   "high": -145.6,
+   "median": -148.6,
+   "records": 1,
+   "level": "type",
+   "kind": "CF2"
+  },
+  "CF2H on N": {
+   "low": -98.4,
+   "high": -92.4,
+   "median": -95.4,
+   "records": 1,
+   "level": "type",
+   "kind": "CF2"
+  },
+  "CF2H on O": {
+   "low": -90.2,
+   "high": -82.0,
+   "median": -86.1,
+   "records": 5,
+   "level": "type",
+   "kind": "CF2"
+  },
+  "CF2H on S": {
+   "low": -124.0,
+   "high": -116.0,
+   "median": -120.5,
+   "records": 3,
+   "level": "type",
+   "kind": "CF2"
+  },
+  "CF2H on alkene": {
+   "low": -128.6,
+   "high": -110.2,
+   "median": -119.4,
+   "records": 2,
+   "level": "type",
+   "kind": "CF2"
+  },
+  "CF2H on alkyl": {
+   "low": -133.8,
+   "high": -108.0,
+   "median": -123.4,
+   "records": 8,
+   "level": "type",
+   "kind": "CF2"
+  },
+  "CF2H on alkyne": {
+   "low": -109.7,
+   "high": -103.7,
+   "median": -106.7,
+   "records": 1,
+   "level": "type",
+   "kind": "CF2"
+  },
+  "CF3": {
+   "low": -109.2,
+   "high": -43.3,
+   "median": -74.3,
+   "records": 565,
+   "level": "kind",
+   "kind": "CF3"
+  },
+  "CF3 beside a fluorinated carbon": {
+   "low": -111.6,
+   "high": -67.0,
+   "median": -81.4,
+   "records": 255,
+   "level": "family",
+   "kind": "CF3"
+  },
+  "CF3 on Br": {
+   "low": -21.1,
+   "high": -15.1,
+   "median": -18.1,
+   "records": 1,
+   "level": "type",
+   "kind": "CF3"
+  },
+  "CF3 on C=O": {
+   "low": -87.6,
+   "high": -66.0,
+   "median": -76.5,
+   "records": 26,
+   "level": "type",
+   "kind": "CF3"
+  },
+  "CF3 on CF": {
+   "low": -111.6,
+   "high": -67.0,
+   "median": -81.4,
+   "records": 255,
+   "level": "type",
+   "kind": "CF3"
+  },
+  "CF3 on Cl": {
+   "low": -31.6,
+   "high": -25.6,
+   "median": -28.6,
+   "records": 1,
+   "level": "type",
+   "kind": "CF3"
+  },
+  "CF3 on H": {
+   "low": -81.6,
+   "high": -75.6,
+   "median": -78.6,
+   "records": 1,
+   "level": "type",
+   "kind": "CF3"
+  },
+  "CF3 on N": {
+   "low": -87.0,
+   "high": -45.2,
+   "median": -59.3,
+   "records": 17,
+   "level": "type",
+   "kind": "CF3"
+  },
+  "CF3 on O": {
+   "low": -112.8,
+   "high": -50.2,
+   "median": -57.9,
+   "records": 40,
+   "level": "type",
+   "kind": "CF3"
+  },
+  "CF3 on P": {
+   "low": -75.0,
+   "high": -69.0,
+   "median": -72.0,
+   "records": 1,
+   "level": "type",
+   "kind": "CF3"
+  },
+  "CF3 on S": {
+   "low": -82.9,
+   "high": -28.1,
+   "median": -66.2,
+   "records": 11,
+   "level": "type",
+   "kind": "CF3"
+  },
+  "CF3 on alkene": {
+   "low": -119.0,
+   "high": -54.8,
+   "median": -63.8,
+   "records": 30,
+   "level": "type",
+   "kind": "CF3"
+  },
+  "CF3 on alkyl": {
+   "low": -95.8,
+   "high": -58.0,
+   "median": -71.7,
+   "records": 115,
+   "level": "type",
+   "kind": "CF3"
+  },
+  "CF3 on alkyne": {
+   "low": -59.3,
+   "high": -47.0,
+   "median": -50.8,
+   "records": 7,
+   "level": "type",
+   "kind": "CF3"
+  },
+  "CF3 on aryl": {
+   "low": -73.6,
+   "high": -43.7,
+   "median": -57.2,
+   "records": 59,
+   "level": "type",
+   "kind": "CF3"
+  },
+  "CF3 on carbon": {
+   "low": -96.8,
+   "high": -43.8,
+   "median": -68.0,
+   "records": 239,
+   "level": "family",
+   "kind": "CF3"
+  },
+  "CF3 on nothing": {
+   "low": -26.9,
+   "high": -20.9,
+   "median": -23.9,
+   "records": 1,
+   "level": "type",
+   "kind": "CF3"
+  },
+  "CF3 with a heteroatom on the carbon": {
+   "low": -100.3,
+   "high": -22.4,
+   "median": -58.4,
+   "records": 71,
+   "level": "family",
+   "kind": "CF3"
+  },
+  "CH2F on CF": {
+   "low": -251.7,
+   "high": -207.3,
+   "median": -240.9,
+   "records": 13,
+   "level": "type",
+   "kind": "alkyl F"
+  },
+  "CH2F on O": {
+   "low": -158.0,
+   "high": -151.5,
+   "median": -154.8,
+   "records": 2,
+   "level": "type",
+   "kind": "alkyl F"
+  },
+  "CH2F on alkene": {
+   "low": -215.7,
+   "high": -209.3,
+   "median": -212.5,
+   "records": 2,
+   "level": "type",
+   "kind": "alkyl F"
+  },
+  "CH2F on alkyl": {
+   "low": -246.5,
+   "high": -210.0,
+   "median": -228.2,
+   "records": 2,
+   "level": "type",
+   "kind": "alkyl F"
+  },
+  "CH2F on alkyne": {
+   "low": -254.0,
+   "high": -248.0,
+   "median": -251.0,
+   "records": 1,
+   "level": "type",
+   "kind": "alkyl F"
+  },
+  "CH2F on aryl": {
+   "low": -210.0,
+   "high": -204.0,
+   "median": -207.0,
+   "records": 1,
+   "level": "type",
+   "kind": "alkyl F"
+  },
+  "CHF on Br": {
+   "low": -158.3,
+   "high": -152.3,
+   "median": -155.3,
+   "records": 1,
+   "level": "type",
+   "kind": "alkyl F"
+  },
+  "CHF on C=O": {
+   "low": -211.6,
+   "high": -188.7,
+   "median": -201.5,
+   "records": 12,
+   "level": "type",
+   "kind": "alkyl F"
+  },
+  "CHF on CF": {
+   "low": -223.6,
+   "high": -189.3,
+   "median": -208.7,
+   "records": 15,
+   "level": "type",
+   "kind": "alkyl F"
+  },
+  "CHF on Cl": {
+   "low": -156.4,
+   "high": -77.9,
+   "median": -137.2,
+   "records": 6,
+   "level": "type",
+   "kind": "alkyl F"
+  },
+  "CHF on O": {
+   "low": -151.7,
+   "high": -134.6,
+   "median": -145.4,
+   "records": 9,
+   "level": "type",
+   "kind": "alkyl F"
+  },
+  "CHF on S": {
+   "low": -142.2,
+   "high": -127.5,
+   "median": -134.8,
+   "records": 2,
+   "level": "type",
+   "kind": "alkyl F"
+  },
+  "CHF on alkene": {
+   "low": -185.4,
+   "high": -179.4,
+   "median": -182.4,
+   "records": 1,
+   "level": "type",
+   "kind": "alkyl F"
+  },
+  "CHF on alkyl": {
+   "low": -221.0,
+   "high": -157.0,
+   "median": -171.0,
+   "records": 7,
+   "level": "type",
+   "kind": "alkyl F"
+  },
+  "CHF on alkyne": {
+   "low": -206.0,
+   "high": -200.0,
+   "median": -203.0,
+   "records": 1,
+   "level": "type",
+   "kind": "alkyl F"
+  },
+  "F on As": {
+   "low": -72.5,
+   "high": -37.6,
+   "median": -66.0,
+   "records": 3,
+   "level": "type",
+   "kind": "F on As"
+  },
+  "F on B": {
+   "low": -147.6,
+   "high": 79.0,
+   "median": -77.0,
+   "records": 7,
+   "level": "type",
+   "kind": "F on B"
+  },
+  "F on F": {
+   "low": 418.5,
+   "high": 424.5,
+   "median": 421.5,
+   "records": 1,
+   "level": "type",
+   "kind": "F on F"
+  },
+  "F on N": {
+   "low": -116.0,
+   "high": 480.0,
+   "median": 25.3,
+   "records": 23,
+   "level": "type",
+   "kind": "F on N"
+  },
+  "F on O": {
+   "low": 117.3,
+   "high": 868.0,
+   "median": 148.3,
+   "records": 18,
+   "level": "type",
+   "kind": "F on O"
+  },
+  "F on P": {
+   "low": -93.7,
+   "high": -32.1,
+   "median": -72.0,
+   "records": 4,
+   "level": "type",
+   "kind": "F on P"
+  },
+  "F on Sb": {
+   "low": -111.0,
+   "high": -105.0,
+   "median": -108.0,
+   "records": 1,
+   "level": "type",
+   "kind": "F on Sb"
+  },
+  "F on Si": {
+   "low": -166.6,
+   "high": -143.2,
+   "median": -163.3,
+   "records": 3,
+   "level": "type",
+   "kind": "F on Si"
+  },
+  "F on Xe": {
+   "low": -194.5,
+   "high": 112.3,
+   "median": -16.7,
+   "records": 3,
+   "level": "type",
+   "kind": "F on Xe"
+  },
+  "F on sp carbon": {
+   "low": -276.0,
+   "high": -154.5,
+   "median": -203.0,
+   "records": 5,
+   "level": "type",
+   "kind": "F on sp carbon"
+  },
+  "F on sulfur": {
+   "low": -364.0,
+   "high": 97.5,
+   "median": 46.0,
+   "records": 12,
+   "level": "type",
+   "kind": "F on sulfur"
+  },
+  "acyl fluoride": {
+   "low": -32.7,
+   "high": 53.8,
+   "median": 19.7,
+   "records": 42,
+   "level": "type",
+   "kind": "acyl fluoride"
+  },
+  "alkyl F": {
+   "low": -250.9,
+   "high": -43.7,
+   "median": -149.6,
+   "records": 240,
+   "level": "kind",
+   "kind": "alkyl F"
+  },
+  "alkyl F beside a fluorinated carbon": {
+   "low": -250.1,
+   "high": -148.8,
+   "median": -191.9,
+   "records": 81,
+   "level": "family",
+   "kind": "alkyl F"
+  },
+  "alkyl F on carbon": {
+   "low": -274.9,
+   "high": -62.9,
+   "median": -193.8,
+   "records": 24,
+   "level": "family",
+   "kind": "alkyl F"
+  },
+  "alkyl F with a heteroatom on the carbon": {
+   "low": -173.5,
+   "high": -12.1,
+   "median": -120.9,
+   "records": 135,
+   "level": "family",
+   "kind": "alkyl F"
+  },
+  "aryl F": {
+   "low": -151.0,
+   "high": -90.1,
+   "median": -113.1,
+   "records": 59,
+   "level": "type",
+   "kind": "aryl F"
+  },
+  "aryl F beside a ring N": {
+   "low": -96.0,
+   "high": -40.0,
+   "median": -72.5,
+   "records": 24,
+   "level": "type",
+   "kind": "aryl F"
+  },
+  "aryl F beside an aryl F": {
+   "low": -198.2,
+   "high": -111.4,
+   "median": -147.2,
+   "records": 78,
+   "level": "type",
+   "kind": "aryl F"
+  },
+  "heteroaryl F": {
+   "low": -145.0,
+   "high": -90.8,
+   "median": -116.6,
+   "records": 16,
+   "level": "type",
+   "kind": "aryl F"
+  },
+  "sulfonyl fluoride": {
+   "low": 30.0,
+   "high": 72.6,
+   "median": 50.0,
+   "records": 32,
+   "level": "type",
+   "kind": "F on sulfur"
+  },
+  "vinyl CF2": {
+   "low": -134.3,
+   "high": -69.6,
+   "median": -118.1,
+   "records": 71,
+   "level": "type",
+   "kind": "vinyl F"
+  },
+  "vinyl F": {
+   "low": -196.8,
+   "high": -53.6,
+   "median": -134.7,
+   "records": 114,
+   "level": "type",
+   "kind": "vinyl F"
+  }
+ }
+}

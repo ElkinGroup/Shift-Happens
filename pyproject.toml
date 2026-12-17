@@ -1,0 +1,55 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reactionnmr-bridge"
+version = "1.0.0"
+description = "Shift Happens: what is in a crude reaction mixture, from its NMR spectra and LC-MS runs"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11,<3.14"
+dependencies = [
+  "numpy>=2.1,<3",
+  "PySide6>=6.8,<7",
+  "pyqtgraph>=0.13.7,<1",
+  "rdkit>=2025.3,<2027",
+  "keyring>=25,<26",
+  "anthropic>=2.12,<3",
+  "httpx2>=2.16,<3",
+  "pillow>=12,<13",
+  "contourpy>=1.3,<2",
+  "scipy>=1.13,<2",
+  "nmrglue>=0.11,<1",
+  "imagecodecs>=2024.1",
+  "rainbow-api>=1.5,<2",
+  "matplotlib>=3.9,<4",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.3,<10", "ruff>=0.9,<1"]
+# What the CSP5 worker process imports; the window itself never loads these.
+predict = ["torch>=2.6,<3", "pandas>=2.2,<3", "scikit-learn>=1.6,<2", "tqdm>=4.65,<5"]
+
+[project.scripts]
+reactionnmr = "reactionnmr.app:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+reactionnmr = ["build_info.json", "data/*.json", "data/*.zip", "ui/assets/logo/*.svg", "ui/workbench/ketcher/**/*", "user_guide/**/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+# The checkout lives in a synced folder; keep test caches out of it.
+addopts = "-p no:cacheprovider"
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F"]

@@ -1,0 +1,496 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Shift Happens guide</title>
+<link rel="stylesheet" href="guide.css">
+</head>
+<body>
+<header class="top">
+  <div class="inner">
+    <img src="images/logo.svg" alt="">
+    <div>
+      <h1>Shift Happens guide</h1>
+      <p>Install the app, analyze your first crude mixture, and read what it found. <a href="quick-start.html">One-page quick start</a></p>
+    </div>
+  </div>
+</header>
+
+<div class="layout">
+<nav class="contents" aria-label="Contents">
+  <h2>Contents</h2>
+  <ol>
+    <li><a href="#what">What the app does</a></li>
+    <li><a href="#windows">Install on Windows</a></li>
+    <li><a href="#mac">Install on a Mac</a></li>
+    <li><a href="#first">First analysis in five steps</a></li>
+    <li><a href="#own">Your own data</a></li>
+    <li><a href="#reading">Reading the result</a></li>
+    <li><a href="#consultation">The consultation and the API key</a></li>
+    <li><a href="#batch">Batch analysis</a></li>
+    <li><a href="#report">Printing the report</a></li>
+    <li><a href="#share">Sharing an experiment</a></li>
+    <li><a href="#when">What to do when…</a></li>
+  </ol>
+</nav>
+
+<main>
+<section id="what">
+  <h2>What the app does</h2>
+  <p class="lead">Shift Happens compares the NMR spectra of a crude reaction mixture with the shifts predicted for every
+    compound the reaction could contain: the starting materials, the product you drew, and likely side products.</p>
+  <p>For each compound it says whether its signals are found in your spectra, marks them on the spectrum, and gives its
+    amount relative to the others. You judge what formed. The predictions run on your computer; none of your data
+    leaves it unless you choose the consultation (<a href="#consultation">below</a>).</p>
+</section>
+
+<section id="windows">
+  <h2>Install on Windows</h2>
+  <p>You need Windows 10 or 11 (64-bit; on an ARM processor, Windows 11), about 6 GB of free disk space, and an
+    internet connection while installing. No administrator rights are needed: everything goes into your own user
+    account.</p>
+  <ol class="steps">
+    <li>Download <code>ShiftHappens-windows-kit.zip</code> (about 54 MB) from the
+      <a href="https://github.com/ElkinGroup/Shift-Happens/releases/latest">latest release on GitHub</a>; the page's README has these steps too.</li>
+    <li>Double-click the zip to open it, then double-click <span class="ui">Install Shift Happens</span>. If Windows
+      says the program may need the other files in the zip, click <span class="ui">Run</span>.</li>
+    <li>On Windows' blue <span class="ui">Windows protected your PC</span> screen, click <span class="ui">More
+      info</span>, then <span class="ui">Run anyway</span> (the installer is not signed).
+      <figure><img src="images/install-windows-smartscreen.svg" alt="Windows' SmartScreen screen: first More info, then Run anyway, circled">
+        <figcaption>Windows' screen, drawn here.</figcaption></figure></li>
+    <li>The installer's window does the rest with no questions: about 1.3 GB of downloads (its own Python, the app's
+      packages and the prediction models), 10 to 25 minutes on a fast connection, with the speed and the time left.
+      <figure><img src="images/install-windows.png" alt="The installer window part-way through, with its four steps, a progress bar, the speed and the time left"></figure></li>
+    <li>Shift Happens opens by itself at the end. Next time, use its desktop icon or the Start menu (press the
+      <kbd>Windows</kbd> key and type <code>Shift Happens</code>).</li>
+  </ol>
+  <p>If something fails that the installer cannot get round by itself (it tries a dropped download again, carrying on
+    where it stopped), its window says what in one sentence, with <span class="ui">Try again</span> and
+    <span class="ui">Copy details</span>. The program goes into <code>%LOCALAPPDATA%\Shift Happens\program</code>
+    (about 2.6 GB, with every step recorded in <code>install.log</code>) and its download cache into
+    <code>%LOCALAPPDATA%\SHc</code>.</p>
+  <details><summary>Update or remove Shift Happens</summary><div>
+    <p>Updates appear on the start screen as a banner with <span class="ui">Update now</span>: click it. The app downloads what
+      the new version needs (new packages or prediction models too, when it has them), shows the progress, and
+      restarts into it; if anything fails, the version you have stays as it was. Your experiments and settings are
+      kept.</p>
+    <p>To remove it: <span class="ui">Settings</span> > <span class="ui">Apps</span> > <span class="ui">Installed
+      apps</span> > Shift Happens > <span class="ui">…</span> > <span class="ui">Uninstall</span> (on Windows 10:
+      <span class="ui">Settings</span> > <span class="ui">Apps</span>, click Shift Happens, <span class="ui">Uninstall</span>).
+      That removes the program, its download cache and its shortcuts. Your experiments, the app's compound library
+      and a saved API key (in Windows Credential Manager) are kept.</p>
+  </div></details>
+</section>
+
+<section id="mac">
+  <h2>Install on a Mac</h2>
+  <p>You need: a Mac with Apple silicon (M1 or later) and macOS 14 or later, or an Intel Mac with macOS 13.3 or later; up to 6 GB of free disk space; and an internet connection
+    while installing. The same kit and steps serve both kinds of Mac; the installer finds out which it is on. On an
+    Intel Mac (not yet tested on a real one) it installs its Python and scientific packages from conda-forge. On an
+    older macOS the installer says so in one sentence: Intel Macs made before 2017 (2018 for the MacBook Air and Mac
+    mini) cannot install macOS 13.</p>
+  <ol class="steps">
+    <li>Download <code>ShiftHappens-macos-kit.zip</code> from the
+      <a href="https://github.com/ElkinGroup/Shift-Happens/releases/latest">latest release on GitHub</a>. Safari unzips it into your Downloads folder; with another
+      browser, double-click the zip there. Open the folder <code>ShiftHappens-…-macos-kit</code> it makes.</li>
+    <li>Open <span class="ui">Install Shift Happens</span>. It is not signed by Apple, so macOS asks you to confirm
+      once. On macOS 13 or 14: Control-click (or right-click) it, choose <span class="ui">Open</span>, then click
+      <span class="ui">Open</span>. On macOS 15 or later: double-click it, click <span class="ui">Done</span>, then
+      in <span class="ui">System Settings</span> &gt; <span class="ui">Privacy &amp; Security</span>, under
+      <span class="ui">Security</span>, click <span class="ui">Open Anyway</span>, then <span class="ui">Open
+      Anyway</span> again with your password or Touch ID. The kit's <code>START-HERE.html</code> shows each screen.
+      <figure class="small"><a href="images/mac-open-anyway.svg" title="Open the picture at full size"><img src="images/mac-open-anyway.svg" alt="Mock-up of System Settings, Privacy and Security: Install Shift Happens was blocked; click Open Anyway"></a></figure></li>
+    <li>Wait. The installer's window shows each step with a progress bar, the speed and the time left; it downloads
+      about 1.5 GB (its own Python and the prediction models) in 10 to 60 minutes, longer on an older Intel Mac or a
+      slow connection. It needs no administrator password, and the Mac stays awake meanwhile.
+      <figure class="small"><a href="images/mac-installer-window.svg" title="Open the picture at full size"><img src="images/mac-installer-window.svg" alt="Mock-up of the installer's window: Step 4 of 5, a progress bar, megabytes, speed, time left and Cancel"></a></figure></li>
+    <li>When it is done, Shift Happens opens by itself, with no further warning. Next time, open the app from the
+      Applications folder in your home folder (in Finder: <span class="ui">Go → Home</span>, then Applications), or press
+      <kbd>Command</kbd>-<kbd>Space</kbd> and type <code>Shift Happens</code>.</li>
+  </ol>
+  <p>Downloads that drop resume where they stopped, and each step is tried again by itself before the window reports a
+    failure, in one sentence, with <span class="ui">Try again</span> (it carries on from there) and
+    <span class="ui">Copy details</span>. Updates are installed by the app itself (<span class="ui">Update now</span>
+    on the start screen). To remove the app, open <span class="ui">Uninstall Shift Happens</span> in the same
+    Applications folder. Your experiments and a saved API key (in the macOS Keychain) stay.</p>
+</section>
+
+<section id="first">
+  <h2>First analysis in five steps</h2>
+  <p>Click any picture to see it at full size. The app comes with two analyzed examples, each with a saved Full
+    analysis: an unpurified Mitsunobu coupling in THF (1D and 2D NMR), and a vial of a photoredox discovery screen
+    (styrene and N,N-dimethylaniline in DMA; 1D and 2D NMR and an LC-MS run). The steps below use the first. Try the
+    app on it before your own data.</p>
+  <ol class="steps">
+    <li>Open Shift Happens. The start screen shows your earlier experiments on the left and the drop area in the
+      middle.
+      <figure><a href="images/start-screen.png" title="Open the picture at full size"><img src="images/start-screen.png" alt="The start screen: the Shift Happens logo, the drop area listing the file types it reads, and the consultation setting below"></a></figure></li>
+    <li>Click <span class="ui">Mitsunobu example (1D + 2D NMR)</span> at the bottom left. The workbench opens: the
+      structures on the left, the spectrum on the right. The other panels (Chromatography, Peaks, Ask the LLM,
+      Overview, Reaction scheme) open from the switches at the top right.
+      <figure><a href="images/workbench-example.png" title="Open the picture at full size"><img src="images/workbench-example.png" alt="The workbench with the Mitsunobu example: structures list on the left, the spectrum with colored markers on the right"></a></figure></li>
+    <li>Read the list of structures. Each has a word that says what the spectra show (<a href="#words">the words are
+      explained below</a>) and a marker: a shape and color that is the same in the list, on the spectrum, and in the
+      report.
+      <figure class="small"><a href="images/bank.png" title="Open the picture at full size"><img src="images/bank.png" alt="The structures list of the example: the counts at the top, then the compounds found, each with its marker, its word and its ratio"></a></figure></li>
+    <li>Look at the spectrum. Once you have run <span class="ui">Quick analysis</span> or <span class="ui">Full
+      analysis</span> on an experiment, markers above the peaks show which compound each signal belongs to; until then
+      the spectrum shows only your own picks and assignments (the example holds a Full analysis, so its markers are
+      there). Drag across the
+      spectrum to zoom in; <kbd>Ctrl</kbd> + wheel (<kbd>Command</kbd> + wheel on a Mac) zooms too, and the wheel alone
+      changes the trace's height. Hold the pointer over a button above the spectrum to see what it does.</li>
+    <li>Click <span class="ui">Print report</span> to see the one-page summary, and <span class="ui">Back to the
+      spectra</span> to return.</li>
+  </ol>
+  <p>The example is already analyzed. With your own data you click <span class="ui">Quick analysis</span> once
+    the files are in (next section).</p>
+</section>
+
+<section id="own">
+  <h2>Your own data</h2>
+  <h3>What to drop</h3>
+  <p>Drag files or folders onto the drop area, or use <span class="ui">Add files or folders…</span>, which
+    takes files, folders or both at once (select several with Ctrl or Shift, then Open). The app reads:</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Kind</th><th>What to give</th></tr></thead>
+    <tbody>
+      <tr><td>NMR folders</td><td>Bruker, Varian and Spinsolve folders as the spectrometer wrote them.
+        For Bruker, give the sample folder that holds the numbered experiments (1, 2, …), or one of those.</td></tr>
+      <tr><td>NMR files</td><td>JCAMP-DX (.dx, .jcamp, .jdx), JEOL (.jdf), Mnova documents (.mnova)</td></tr>
+      <tr><td>Nuclei</td><td>1D ¹H, ¹³C (DEPT and APT too), ¹⁹F and ³¹P; 2D HSQC, HMQC, HMBC, COSY, TOCSY, NOESY and ROESY.
+        A ³¹P spectrum keeps the file's referencing (85 % H₃PO₄ at 0 ppm).</td></tr>
+      <tr><td>LC-MS</td><td>Agilent ChemStation (.D), mzML (.mzML), Agilent OpenLab (.rslt). An Agilent MassHunter
+        .D folder is not read: export the run as .mzML (MassHunter Qualitative Analysis or ProteoWizard msconvert) and
+        add that file. Of a result set saved
+        for a sequence, the app asks which injections to add and names each by its sample; each further one gets a
+        timepoint of its own.</td></tr>
+      <tr><td>Schemes</td><td>ChemDraw (.cdx, .cdxml), MOL, RXN, SDF, SMILES (.smi, .smiles)</td></tr>
+      <tr><td>Archives</td><td>Any of these zipped or compressed (.zip, .tar, .tar.gz, .7z, .rar and the like): the
+        app unpacks the archive and adds everything it holds, spectra, LC-MS runs and schemes alike.</td></tr>
+    </tbody>
+  </table></div>
+  <p>No scheme file? Under <span class="ui">Scheme ▾</span>, choose <span class="ui">Paste a scheme</span> (copy it in ChemDraw first, or paste reaction
+    SMILES) or <span class="ui">Draw a scheme</span>. <span class="ui">Upload scheme from image…</span> reads a
+    photo or screenshot of a lab notebook page with the LLM in a few seconds (with your API key, or by copy and paste
+    through an LLM chat): the compounds with their roles, names, amounts and equivalents, and the conditions. It then
+    draws the scheme it read beside the picture and asks <span class="ui">Is this correct?</span>
+    <span class="ui">Accept</span> adds it, <span class="ui">Edit</span> opens a table where every compound and
+    condition can be changed (the drawing follows), and <span class="ui">Cancel</span> adds nothing. A compound whose
+    structure could not be found with confidence is marked ? until you write its SMILES, name or CAS number, confirm
+    it, or leave it out; Accept waits until none is left. In the workbench it is in the Consultation
+    menu, under <span class="ui">Spectrum from a picture…</span>.</p>
+  <h3>Start the experiment</h3>
+  <ol class="steps">
+    <li>Drop the scheme and the spectra. The start screen lists what it took each item for (a scheme with its
+      structures, NMR samples with their spectra). Anything it cannot read is listed in red with the reason.
+      <figure><a href="images/start-staged.png" title="Open the picture at full size"><img src="images/start-staged.png" alt="The start screen after a drop: the reaction scheme drawn, two NMR samples with their spectra, a name field and the Open experiment button"></a></figure></li>
+    <li>Type a name and click <span class="ui">Open experiment</span>.</li>
+    <li>If you dropped several samples, the app asks whether they are separate timepoints (for example 30 min and 2 h,
+      or before and after workup). Choose <span class="ui">Separate timepoints</span> to compare them.
+      <figure class="small"><a href="images/several-samples.png" title="Open the picture at full size"><img src="images/several-samples.png" alt="The question These are 2 samples, with the buttons Separate timepoints, All in Reaction mixture and Cancel"></a></figure></li>
+    <li>Click <span class="ui">Quick analysis</span>. The app lists the compounds the reaction could give,
+      predicts their spectra and compares them with yours. This takes one to several minutes; the window says what it
+      is doing, and you can keep looking at the spectra meanwhile.</li>
+  </ol>
+  <p>A few seconds after files are added, the app starts its own analysis in the background, without the LLM. It
+    words the compounds in the structures list but draws nothing on the spectra: its matches show once you run Quick
+    analysis or Full analysis. Removing or moving a spectrum, or removing a timepoint, while it runs stops it and makes
+    the change; during a Quick or Full analysis the app asks you to stop it or wait first.</p>
+  <h3>Timepoints</h3>
+  <p>Each timepoint is a chip above the spectrum. Its menu (the small arrow) lists its spectra (each can be shown,
+    moved to another timepoint or removed), adds files or folders, renames it, sets its section (Crude, Clean reference, Column fraction group, After workup), moves it,
+    or removes it. Added spectra are filed in a section you choose; a new Crude section is a later timepoint.</p>
+  <p>The <span class="ui">Sample:</span> button beside <span class="ui">Quick analysis</span> says what the analyzed
+    sample is as a whole: crude, purified (the main compound and its share are reported), fraction, or isolation (no
+    side products of a reaction are listed).</p>
+  <figure class="small"><a href="images/timepoint-menu.png" title="Open the picture at full size"><img src="images/timepoint-menu.png" alt="A timepoint's menu: its two spectra, Rename, Add files or folders, the four sections, Move left, Move right, Remove"></a></figure>
+  <p>The app sets each ¹H spectrum's scale by its residual solvent signal. Where more than one signal could be it,
+    check or change its choice in <span class="ui">Options → Residual-solvent peak…</span>. Masses you saw by LC-MS,
+    without a run file to add, go in <span class="ui">Options → Observed masses…</span>.</p>
+  <h3>Add a structure</h3>
+  <p>Suspect something the app did not list? Click <span class="ui">Add</span> above the structures. Draw it, search
+    it by name or CAS number (common compounds, solvents and abbreviations such as DCM or HATU), or type or paste
+    SMILES. Click <span class="ui">Add</span>, then <span class="ui">Quick analysis</span> again.</p>
+  <figure><a href="images/structure-editor.png" title="Open the picture at full size"><img src="images/structure-editor.png" alt="The Add structure window on Search by name: typing ethyl acet lists ethyl acetate, ethyl acetoacetate and its ketal, each with its drawing"></a></figure>
+  <h3>Start again</h3>
+  <p><span class="ui">Options → Clear the analysis…</span> returns the experiment to where it was before its first
+    analysis. It takes out the results and amounts, the story and the advice on what to run next, the structures the
+    app or a model suggested that you did not keep, and the consultations and full analyses. Your spectra and LC-MS
+    runs with your phasing, referencing, picks, integrals and assignments stay, and so do the scheme, the structures
+    you drew, imported or kept, and the timepoints. It asks first, and <span class="ui">Options → Undo clear</span>
+    brings the analysis back until you analyze again.</p>
+</section>
+
+<section id="reading">
+  <h2>Reading the result</h2>
+  <h3 id="words">The words</h3>
+  <p>Each structure gets one word, with the sentence that decided it underneath (for example "Its own signal is seen:
+    6.44 ppm (d, J = 16.0 Hz; trans CH=CH)").</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Word</th><th>Meaning</th></tr></thead>
+    <tbody>
+      <tr><td>Found</td><td>Its own signals are where they are predicted, and no other listed compound explains them.</td></tr>
+      <tr><td>Likely</td><td>Several of its signals fit, or the language model's reading supports it, while some overlap or
+        uncertainty in a predicted shift remains.</td></tr>
+      <tr><td>Possibly</td><td>Part of the evidence fits: one kind of spectrum only, signals shared with a look-alike, or
+        its mass in the LC-MS run alone. The sentence says which spectrum would settle it (often HSQC or ¹³C).</td></tr>
+      <tr><td>Not found</td><td>The signals that would show it are absent from the spectra.</td></tr>
+      <tr><td>Not checked</td><td>It was not compared: no prediction or no spectrum that could test it, or a suggestion
+        you have not kept yet.</td></tr>
+    </tbody>
+  </table></div>
+  <p>Compounds whose signals are absent are not shown. <span class="ui">Suggested</span> structures are ones the app
+    (or the consultation) proposes beyond your scheme: keep or dismiss each. The counts above the list (found, likely, possibly, not found) show only the structures with that word when
+    clicked. Structures the spectra could not check (no predicted shifts, or no spectrum here can show them) stand
+    last, under <span class="ui">Could not be checked</span>. A structure's details say when it was proposed to explain
+    an NMR signal or an LC-MS mass that nothing else explained. <span class="ui">New</span> marks structures
+    added since you last looked.</p>
+  <h3 id="known">Known compounds and reported data</h3>
+  <p>After an analysis, the app can ask PubChem which listed compounds are known. A known compound (one with a paper or
+    a patent) gets an open-book symbol on its row, and its details say what PubChem holds, with a link to its page. The
+    first time an analysis has results, the app asks whether it may do this; change the answer later under
+    <span class="ui">Options → About</span>. Only each structure's InChIKey is sent: a 27-letter hash from which a
+    compound nobody registered cannot be recovered (a registered one is identified by it). The answers are kept on this
+    computer. Being known says nothing about whether the compound is in your tube, and it never changes a word.</p>
+  <p>If a compound's NMR data are reported in a paper or a database, click <span class="ui">Add reported data</span>
+    in its details and paste them as written, with where they are from. The model reads them beside the
+    predicted shifts in the next Quick analysis or Full analysis. They are kept on this computer for later experiments
+    that list the same compound. The model also gets the measured spectra the app ships for compounds in nmrshiftdb2.
+    Reported data are another laboratory's, often in another solvent, so the model treats them as information, not as
+    the answer.</p>
+  <h3>Amounts</h3>
+  <p>Amounts are ratios, not yields: each compound relative to one you choose, set to 1. Choose which under
+    <span class="ui">Amounts relative to</span> (the largest compound by default). The ratios appear under each
+    structure in the scheme and the report.</p>
+  <p>A ratio becomes an NMR yield only when you state both the internal standard with its amount and the starting
+    material. Type the standard on the line beside the scheme, such as <span class="ui">mesitylene 0.5 equiv</span>
+    (equivalents of the starting material), or <span class="ui">mesitylene 0.05 mmol</span> with the starting
+    material's amount in the conditions (<span class="ui">0.1 mmol of each substrate</span>). Each compound then
+    reads, for example, <span class="ui">ratio 0.62 · 31 % NMR yield</span>, and a starting material reads what is
+    left of it.</p>
+  <h3>Reaction scheme and notes</h3>
+  <p>The <span class="ui">Reaction scheme</span> panel shows the scheme with each ticked structure's word and ratio, and
+    its conditions. Its buttons change the scheme: <span class="ui">Edit scheme and conditions…</span> (as text),
+    <span class="ui">Draw…</span> and <span class="ui">From a picture…</span>. Type what you saw or did in
+    <span class="ui">Notes</span> (a color change, gas, a precipitate, the workup): they are saved with the experiment
+    and sent to the LLM with the scheme. Without a scheme you can still analyze; a warning above the structures says
+    that only solvents, common impurities and the structures you add are looked for.</p>
+  <h3>Overview</h3>
+  <p>The <span class="ui">Overview</span> panel opens from its switch at the top right. From the top it holds
+    <span class="ui">What happened in this reaction</span>, the findings in plain sentences; the
+    <span class="ui">Mass balance</span>, a table of each input (charged, found, unaccounted for), with the signals
+    and LC-MS components that are still open; and <span class="ui">Next experiments</span>, where the consultation
+    proposes the experiments that would settle the open compounds, one card each.</p>
+  <h3>Asking the LLM</h3>
+  <p>The panel <span class="ui">Ask the LLM</span> opens from its switch in the bar beside <span class="ui">Spectra</span>.
+    With a key stored, each tab is a chat about the open experiment. A new chat shows sample questions that drift
+    about; click one to put it in the box, change it if you like, and press Enter to send
+    (Shift+Enter starts a new line, so a pasted procedure fits). The reply is written as it arrives. Between its
+    sentences the model may read your spectra and LC-MS runs; each such step is listed in small print. A structure
+    it proposes is drawn with a <span class="ui">Keep</span> button and waits in the structure list as a suggestion.
+    <span class="ui">Stop</span> ends a reply; what it wrote stays. A chat is saved with the experiment:
+    <span class="ui">Earlier chats</span>, in a new chat, opens one again.</p>
+  <p>With an Anthropic key and <span class="ui">Search the web</span> ticked, a question about the literature is
+    answered from a web search, with its sources listed under the reply; each search costs 1 cent and its search
+    words go to Anthropic's search service. Another service answers such a question from memory and says so. The
+    cost of the chat so far is under the box. The chat asks Claude Opus 5.5 at high effort, or its equal on another
+    service; <span class="ui">Chat</span> under Models in the consultation's setting changes either.</p>
+  <p>To ask about a signal, right-click a peak and choose <span class="ui">Ask about this peak…</span>, the first
+    entry of the list: the signal is attached to your next message. Without a key the panel holds single questions
+    instead, each a tab, asked by copy and paste.</p>
+  <h3>Analyses that go on while you work elsewhere</h3>
+  <p>A Quick analysis, or a Full analysis, goes on when you open another experiment or the start screen. While one runs,
+    a blue mark with the number of analyses blinks slowly at the top; click it to see each one, how far it is, and to
+    <span class="ui">Open</span> its experiment or <span class="ui">Stop</span> it (it keeps what it found). One
+    automatic analysis runs at a time: a second waits until the first ends and says so. A finished analysis stays in
+    the list until you open its experiment or click <span class="ui">Clear finished</span>.</p>
+  <h3>Arranging the panels</h3>
+  <p>Structures, Spectra, Chromatography, Peaks, Ask the LLM, Overview and Reaction scheme are panels. Drag a panel by its
+    title to another side or out of the window (its arrow button puts it back in its place); drag the gap between
+    panels to resize them; close one with its ×. The switches at the top right list every panel: click one to show
+    or hide it. The Structures panel stays on the left; a panel you open goes on top of the stack on its right and
+    pushes the others down. When the open panels need more height than the window has, the stack scrolls: turn the
+    wheel over a panel's title or drag the bar at the right. At first only Structures and Spectra are open (Chromatography too, for an
+    experiment with only an LC-MS run); an analysis that ends says where its results are rather than opening more
+    panels. <span class="ui">Options → Reset panel layout</span> puts them back. The app remembers your layout for every
+    experiment you open.</p>
+  <figure><a href="images/next-experiments.png" title="Open the picture at full size"><img src="images/next-experiments.png" alt="The workbench with the Overview panel open over the spectrum: what happened in the reaction, in plain sentences"></a></figure>
+</section>
+
+<section id="consultation">
+  <h2>The consultation and the API key</h2>
+  <p>The app can ask an LLM (a large language model) to propose compounds your scheme does not list, and experiments that
+    would settle the open ones. Every proposal is judged by the same comparison with your spectra. You choose the route
+    in the <span class="ui">Consultation</span> menu of the top row, after <span class="ui">Quick analysis</span>
+    and <span class="ui">Full analysis</span>, or on the start screen.</p>
+  <p><span class="ui">Full analysis</span> needs the API key. The model works through the spectra and runs
+    themselves, looks at pictures of them, and writes a report with a ledger of every signal; a run takes about 11 to
+    21 minutes and costs about US$5 to 6 a sample. No cost or time limit stops it: it ends with its report, and you can
+    stop it at any time and keep what it found.</p>
+  <figure class="small"><a href="images/route-menu.png" title="Open the picture at full size"><img src="images/route-menu.png" alt="The Consultation menu: API key, Copy and paste, Key and what is sent, Spectrum from a picture, and Upload scheme from image"></a></figure>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Route</th><th>What happens</th></tr></thead>
+    <tbody>
+      <tr><td>API key</td><td>The app sends the question itself when you analyze. Billed to the account of the key: Anthropic,
+        MIT Parley, OpenAI, Google Gemini, OpenRouter or another OpenAI-compatible service.</td></tr>
+      <tr><td>Copy and paste</td><td>The app shows the question; you copy it into an LLM chat, then paste the reply back.
+        No key needed.</td></tr>
+    </tbody>
+  </table></div>
+  <p><strong>What is sent:</strong> the reaction scheme with its conditions and your notes, the listed structures with their
+    names and the peak tables. A Full analysis also sends what the model's own code prints as it works on copies of
+    the spectra on your computer: integrals, fitted lines, stretches of the spectra, ion traces and the plots it
+    draws. Spectra files and file paths stay on your computer.</p>
+  <h3>Get a key</h3>
+  <p>An API key is a long code that lets the app send requests to the LLM for you; your LLM provider bills them to the
+    account that made the key. It is paid separately from a chat subscription. The steps below get an Anthropic key;
+    for another service, see the next section. Treat it like a password: if it leaks,
+    delete it on the API keys page and make a new one.</p>
+  <ol class="steps">
+    <li>Sign in, or make an account, at the Anthropic Console,
+      <a href="https://platform.claude.com/">platform.claude.com</a>.</li>
+    <li>Under <span class="ui">Billing</span>, buy prepaid credits. A new account has none, and requests fail until
+      it does.</li>
+    <li>Open <a href="https://platform.claude.com/settings/keys"><span class="ui">API keys</span></a>.</li>
+    <li>Click <span class="ui">Create key</span>, name it, and select a workspace (the app needs a key that belongs
+      to one). Copy the key; it starts with <code>sk-ant-</code> and is shown only once.</li>
+    <li>In Shift Happens, choose <span class="ui">API key</span>, paste the key and click
+      <span class="ui">Save</span>. It is kept in Windows Credential Manager or the macOS Keychain, nowhere else.</li>
+  </ol>
+  <h3>Another AI service</h3>
+  <p>The same questions can go to MIT Parley, OpenAI, Google Gemini, OpenRouter or any service that speaks OpenAI's
+    chat-completions format. In the consultation settings, pick it under <span class="ui">Service</span>, type a model
+    name if you want one other than the default, paste that service's key and click <span class="ui">Save</span>.
+    Each service keeps its own key. The app was measured with Anthropic's models only; another model may find less.</p>
+  <ul>
+    <li><strong>MIT Parley</strong>: sign in at <a href="https://parley.mit.edu/">parley.mit.edu</a> with your MIT
+      account, open <span class="ui">Parley API</span> and copy your key under <span class="ui">My Keys</span> (it
+      starts with <code>sk-parley-v1-</code>). Students start with $10 of free credit, faculty and staff with $30. The
+      default model is <code>claude-opus-5-5</code>; <a href="https://parley-docs.mit.edu/">parley-docs.mit.edu</a>
+      lists the others.</li>
+    <li><strong>OpenAI</strong>: <a href="https://platform.openai.com/api-keys">platform.openai.com/api-keys</a>;
+      <strong>Google Gemini</strong>: <a href="https://aistudio.google.com/apikey">aistudio.google.com/apikey</a>;
+      <strong>OpenRouter</strong>: <a href="https://openrouter.ai/keys">openrouter.ai/keys</a>.</li>
+  </ul>
+  <h3>What it costs</h3>
+  <p>With Anthropic's models, a Quick analysis costs about 40 cents and takes 2 to 3 minutes a sample; a Full analysis
+    costs about US$5 to 6 and takes 11 to 21 minutes a sample. The app shows an estimate before each call and this month's total; set
+    <span class="ui">Ask first above</span> to a monthly amount and it asks before going over. API use is billed
+    separately from a chat subscription, through prepaid credits in the Console.</p>
+</section>
+
+<section id="batch">
+  <h2>Batch analysis</h2>
+  <p>To analyze many reactions in one go, click <span class="ui">Batch: many reactions…</span> at the bottom left of
+    the start screen.</p>
+  <ol class="steps">
+    <li>Make one folder (or zip) per reaction with its spectra, any LC-MS runs, and a text file
+      <code>scheme.txt</code> that names the reaction:
+      <pre><code>name: Wittig olefination
+starting material: benzaldehyde
+reagent: COC(=O)C=P(c1ccccc1)(c1ccccc1)c1ccccc1
+product: methyl cinnamate
+timepoint: 30 min (reaction): crude</code></pre>
+      Each compound is SMILES, a CAS number, or a common name the app knows. A folder that holds a scheme file
+      (ChemDraw, RXN, MOL, SDF, SMILES) needs no <code>scheme.txt</code>.</li>
+    <li>Drop all the folders or zips on the batch window. Each becomes a row with what was read and its scheme. A row
+      with a problem says so in red; click <span class="ui">Fix scheme…</span> to correct it.
+      <figure><a href="images/batch.png" title="Open the picture at full size"><img src="images/batch.png" alt="The batch window with two reactions waiting: the Mitsunobu coupling and the photoredox discovery vial"></a></figure></li>
+    <li>Click <span class="ui">Process all</span>. Each row shows its progress, then a summary (found, tentative,
+      anything unexpected, the next experiment). Click a row to open that reaction in the workbench.</li>
+    <li>Click <span class="ui">Export CSV…</span> for one line per reaction, for a spreadsheet.</li>
+  </ol>
+  <p>The list stays when you close the window; <span class="ui">Process the rest</span> carries on after a stop. A
+    bundle dropped on the start screen is recognized too: the app offers to open it as one experiment or in Batch.</p>
+</section>
+
+<section id="report">
+  <h2>Printing the report</h2>
+  <p>Click <span class="ui">Print report</span>. The page shows the ticked structures with their words, ratios and
+    the reason for each.</p>
+  <figure><a href="images/report.png" title="Open the picture at full size"><img src="images/report.png" alt="The report page: the reaction scheme with each compound's marker, and the word and ratio of those found, and the buttons Save as PDF, Print, Export to ChemDraw and Export data"></a></figure>
+  <ul>
+    <li><span class="ui">Save as PDF…</span> and <span class="ui">Print…</span>: one page.</li>
+    <li><span class="ui">Full details</span>: adds the results table, a page per structure (its shift table,
+      evidence and spectrum regions), the structures left out, the amounts and what to run next.</li>
+    <li><span class="ui">Export to ChemDraw…</span>: the reaction scheme in a file ChemDraw opens, with each ticked structure after the arrow and its word and amount under it.</li>
+    <li><span class="ui">Export data…</span>: the results as data files (CSV, JSON, SDF) for a spreadsheet or a
+      script.</li>
+  </ul>
+  <p>Untick a structure in the list to leave it out of the report.</p>
+</section>
+
+<section id="share">
+  <h2>Sharing an experiment</h2>
+  <p>An experiment can be sent to someone as one file, which they open in Shift Happens with the analysis as you left
+    it: spectra, LC-MS runs, scheme, structures, results, amounts, consultations and saved questions.</p>
+  <ol class="steps">
+    <li>Open <span class="ui">Experiments</span> and click <span class="ui">Export experiment…</span>, or point at an
+      experiment in the list and click <span class="ui">Export</span>. The save dialog gives its size; the file is
+      that size or smaller.</li>
+    <li>Choose where to save it. The file ends in <code>.shexp</code>. A bar shows the progress, and you can keep
+      working meanwhile.</li>
+    <li>Send the file as it is (email, a shared folder).</li>
+  </ol>
+  <p>To open one you were sent, drop the <code>.shexp</code> file on the start screen, or click
+    <span class="ui">Experiments</span> › <span class="ui">Open an exported experiment…</span>. It is unpacked into
+    your experiments folder and opened, without analyzing again. If an experiment of that name is already there,
+    both are kept: the new one is called "Name (imported)".</p>
+  <p>The file holds no API key and no folder names or user name of the computer that made it: paths are cut to the
+    sample's own folders. If it was analyzed with another build of the app, the line above the structures says so;
+    <span class="ui">Quick analysis</span> redoes the analysis with yours. A file made by a newer version of
+    the app is refused until you update.</p>
+  <p>Experiments are kept compressed, with no loss: a saved spectrum reads back exactly as it was stored. Experiments
+    saved by a version before 0.4.24 are compressed by themselves, in the background, after you open the updated app
+    (a few seconds each; you can keep working, and closing the app does no harm). An experiment or an exported file
+    from this version cannot be opened by an older one: update that computer first.</p>
+</section>
+
+<section id="when">
+  <h2>What to do when…</h2>
+  <details open><summary>A file was not added</summary><div>
+    <p>The red note on the start screen says why. Check that the file type is in the <a href="#own">table above</a>.
+      For Bruker data, give the sample folder (the one holding the numbered experiment folders) or its zip, not a
+      single file from inside it. Word files, pictures and PDFs are not read.</p>
+  </div></details>
+  <details><summary>Nothing is found, or everything is tentative</summary><div>
+    <ul>
+      <li>Check that the scheme was read as you meant: the line above the spectrum says, for example, "Scheme: 1
+        starting material, 1 reagent, 1 product". A product drawn the same as a starting material is flagged in red.
+        A scheme may have no product: the first analysis then asks once whether to add one, since a drawn product
+        also lists its isomers and what the reagents do to it and says whether it is found.</li>
+      <li>Check the solvent (the menu above the spectrum, for example CDCl3) and the residual-solvent peak
+        (<span class="ui">Options → Residual-solvent peak…</span>).</li>
+      <li>A ¹H spectrum alone often leaves compounds tentative. Add the HSQC or ¹³C spectrum the sentence names and
+        analyze again.</li>
+      <li>Add structures you suspect with <span class="ui">Add</span>, or use the consultation.</li>
+    </ul>
+  </div></details>
+  <details><summary>The analysis is slow</summary><div>
+    <p>An analysis predicts the spectra of every listed compound with models that run on your computer; it takes one
+      to several minutes, longer for big molecules, many listed compounds or many timepoints. Plug a laptop in and
+      close other heavy programs. You can keep reading the spectra while it runs.</p>
+  </div></details>
+  <details><summary>The window stops responding</summary><div>
+    <p>Close Shift Happens and start it with stall logging, then do what froze it again:</p>
+    <p>On Windows, in PowerShell:</p>
+    <pre><code>&amp; "$env:LOCALAPPDATA\Shift Happens\program\env\Scripts\pythonw.exe" -I "$env:LOCALAPPDATA\Shift Happens\program\launch.pyw" --diagnose-stalls</code></pre>
+    <p>On a Mac (installed with the script; this command not yet tried on a Mac), in Terminal:</p>
+    <pre><code>"$HOME/Applications/Shift Happens.app/Contents/MacOS/Shift Happens" --diagnose-stalls</code></pre>
+    <p>Each time the window is held for more than 0.3 s, the app writes where it was to <code>stalls.log</code>: on
+      Windows in <code>%APPDATA%\Shift Happens\Shift Happens</code>, on a Mac in
+      <code>~/Library/Application Support/Shift Happens/Shift Happens</code>. Attach that file to a problem report
+      (next item).</p>
+  </div></details>
+  <details open><summary>Something else is wrong: report a problem</summary><div>
+    <p>Open an issue on the project's GitHub Issues page. Say what you did and what happened, the app's version
+      (<span class="ui">About</span> at the foot of the start screen), and attach <code>errors.log</code> or
+      <code>stalls.log</code> from the folder above if there is one. Leave out anything you would not publish: an
+      issue is public.</p>
+  </div></details>
+</section>
+</main>
+</div>
+</body>
+</html>

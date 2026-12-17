@@ -1,0 +1,122 @@
+/* Shift Happens user guide: the app's brand colours (theme.COLORS), the system's own fonts (opened offline, so no web
+   fonts). Layout: a contents column beside one reading column of about 70 characters; one column on a narrow screen. */
+:root {
+  --deep: #1E3FC4;      /* brand_deep: links, step numbers */
+  --blue: #1597E5;      /* brand_blue */
+  --cyan: #22D3EE;      /* brand_cyan */
+  --ink: #0F172A;       /* brand_ink: text */
+  --muted: #475569;     /* secondary text */
+  --page: #F6F8FC;      /* the page, a cool white like the app's */
+  --paper: #FFFFFF;     /* figures and panels */
+  --tint: #EDF3FC;      /* brand_tint: notes */
+  --rule: #D6E4F7;      /* brand_rule: borders */
+  --caution-bg: #FFF4E0;
+  --caution-ink: #7A4B00;
+  --text: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", system-ui, sans-serif;
+  --mono: "Cascadia Mono", Consolas, "SF Mono", Menlo, monospace;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --deep: #7FA2FF; --blue: #4FB3F0; --cyan: #22D3EE; --ink: #E6ECF7; --muted: #A3B1C6;
+    --page: #0B1430; --paper: #121D3D; --tint: #16264D; --rule: #26396A;
+    --caution-bg: #3A2A0B; --caution-ink: #FFD48A; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --deep: #7FA2FF; --blue: #4FB3F0; --cyan: #22D3EE; --ink: #E6ECF7; --muted: #A3B1C6;
+  --page: #0B1430; --paper: #121D3D; --tint: #16264D; --rule: #26396A;
+  --caution-bg: #3A2A0B; --caution-ink: #FFD48A; color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--page); color: var(--ink);
+  font: 16px/1.6 var(--text);
+}
+a { color: var(--deep); text-underline-offset: 2px; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; border-radius: 4px; }
+img { max-width: 100%; height: auto; }
+
+header.top {
+  background: var(--paper); border-bottom: 1px solid var(--rule);
+  padding-block: 18px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+header.top .inner { max-width: 1120px; margin: 0 auto; display: flex; align-items: center; gap: 14px; }
+header.top img { width: 44px; height: 44px; }
+header.top h1 { margin: 0; font-size: 1.6rem; line-height: 1.2; text-wrap: balance; }
+header.top p { max-width: none; margin: 2px 0 0; color: var(--muted); font-size: .95rem; }
+
+.layout {
+  max-width: 1120px; margin: 0 auto; display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 40px;
+  padding-block: 28px 64px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.layout.single { grid-template-columns: minmax(0, 1fr); }
+nav.contents { position: sticky; top: 16px; align-self: start; font-size: .92rem; }
+nav.contents h2 { font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 0 0 8px; }
+nav.contents ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+nav.contents a { display: block; padding: 4px 8px; border-radius: 6px; text-decoration: none; color: var(--ink); }
+nav.contents a:hover { background: var(--tint); color: var(--deep); }
+
+main { max-width: 880px; min-width: 0; }   /* text keeps 70ch; pictures use the width */
+main > section { padding-top: 8px; margin-bottom: 44px; }
+h2 { font-size: 1.45rem; line-height: 1.25; margin: 0 0 12px; text-wrap: balance; }
+h3 { font-size: 1.1rem; margin: 26px 0 8px; }
+p, li { max-width: 70ch; }
+.lead { font-size: 1.08rem; color: var(--muted); }
+
+/* Numbered steps: the order is the instruction. */
+ol.steps { list-style: none; counter-reset: step; padding: 0; margin: 14px 0; display: grid; gap: 18px; }
+ol.steps > li { counter-increment: step; position: relative; padding-left: 44px; }
+ol.steps > li::before {
+  content: counter(step); position: absolute; left: 0; top: 0; width: 30px; height: 30px; border-radius: 50%;
+  display: grid; place-items: center; font-weight: 700; font-size: .9rem; color: #FFFFFF;
+  background: linear-gradient(135deg, var(--deep), var(--blue));
+}
+
+figure { margin: 12px 0 0; }
+figure a { display: block; }
+figure img { display: block; border: 1px solid var(--rule); border-radius: 8px; background: var(--paper); }
+figure.small img { max-width: 440px; }
+figcaption { color: var(--muted); font-size: .88rem; margin-top: 6px; }
+
+.note, .caution { border-radius: 8px; padding: 12px 16px; margin: 16px 0; }
+.note { background: var(--tint); border: 1px solid var(--rule); }
+.caution { background: var(--caution-bg); color: var(--caution-ink); border: 1px solid var(--caution-ink); }
+.note > :first-child, .caution > :first-child { margin-top: 0; }
+.note > :last-child, .caution > :last-child { margin-bottom: 0; }
+
+.ui { font-weight: 600; }   /* a button, menu or label in the window, written as the window writes it */
+kbd {
+  font: .85em var(--mono); padding: 1px 6px; border: 1px solid var(--rule); border-bottom-width: 2px; border-radius: 4px;
+  background: var(--paper);
+}
+code { font: .9em var(--mono); background: var(--tint); padding: 1px 5px; border-radius: 4px; }
+pre {
+  font: .88rem/1.5 var(--mono); background: var(--paper); border: 1px solid var(--rule); border-radius: 8px;
+  padding: 12px 14px; overflow-x: auto; margin: 10px 0;
+  -webkit-user-select: all; user-select: all;   /* one click selects the block, so a copied command takes no neighboring word */
+}
+pre code { background: none; padding: 0; }
+
+.table-wrap { overflow-x: auto; margin: 12px 0; }
+table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--rule); }
+th { font-size: .78rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+td:first-child { white-space: nowrap; font-weight: 600; }
+
+details { border: 1px solid var(--rule); border-radius: 8px; background: var(--paper); margin: 10px 0; }
+details > summary { cursor: pointer; padding: 10px 14px; font-weight: 600; }
+details > div { padding: 0 14px 12px; }
+
+@media (max-width: 820px) {
+  .layout { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  nav.contents { position: static; }
+}
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+@media print {
+  nav.contents { display: none; }
+  .layout { display: block; padding: 0; }
+  body { background: #FFFFFF; font-size: 11pt; }
+  figure, ol.steps > li, .note, .caution { break-inside: avoid; }
+}

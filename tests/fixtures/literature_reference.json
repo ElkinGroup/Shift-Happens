@@ -1,0 +1,117 @@
+{
+ "schema_version": 1,
+ "kind": "published-peak-regions",
+ "representation": "published-peak-regions",
+ "name": "Triphenylphosphine oxide · published CDCl3 reference",
+ "candidate_smiles": "O=P(c1ccccc1)(c1ccccc1)c1ccccc1",
+ "source": {
+  "title": "Microwave-Assisted P–C Coupling of the Less Reactive Chlorobenzene and >P(O)H Reagents in the Absence of the Usual Mono- and Bidental P-Ligands",
+  "authors": [
+   "Bianka Huszár",
+   "Zoltán Mucsi",
+   "György Keglevich"
+  ],
+  "journal": "Molecules",
+  "year": 2025,
+  "volume": 30,
+  "issue": 5,
+  "article_number": 1045,
+  "doi": "10.3390/molecules30051045",
+  "url": "https://www.mdpi.com/1420-3049/30/5/1045",
+  "section": "3.2.1, Triphenylphosphine Oxide (1)",
+  "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11901695/",
+  "verified_metadata_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11901695/fullTextXML",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "supplementary_url": "https://mdpi-res.com/d_attachment/molecules/molecules-30-01045/article_deploy/molecules-30-01045-s001.zip",
+  "supplementary_sha256": "12f74bbba32d0594c6276dc42da03ebe1c114f9cb42805569fbde813ec9f36f1",
+  "transformation": "Published section 3.2.1 measured shift regions and centers transcribed; no spectrum digitization"
+ },
+ "solvent": "CDCl3",
+ "accepted_solvent": "chloroform",
+ "nuclei": [
+  "1H",
+  "13C"
+ ],
+ "field_mhz": {
+  "1H": 300.0,
+  "13C": 75.5
+ },
+ "resonances": {
+  "1H": [
+   {
+    "ppm_range": [
+     7.59,
+     7.72
+    ],
+    "weight": 6.0,
+    "multiplicity": "m",
+    "reported_proton_count": 6
+   },
+   {
+    "ppm_range": [
+     7.48,
+     7.56
+    ],
+    "weight": 3.0,
+    "multiplicity": "m",
+    "reported_proton_count": 3
+   },
+   {
+    "ppm_range": [
+     7.38,
+     7.48
+    ],
+    "weight": 6.0,
+    "multiplicity": "m",
+    "reported_proton_count": 6
+   }
+  ],
+  "13C": [
+   {
+    "shift_ppm": 132.7,
+    "multiplicity": "d",
+    "coupling_nucleus": "31P",
+    "coupling_hz": 103.8
+   },
+   {
+    "shift_ppm": 132.2,
+    "multiplicity": "d",
+    "coupling_nucleus": "31P",
+    "coupling_hz": 9.9
+   },
+   {
+    "shift_ppm": 132.0,
+    "multiplicity": "d",
+    "coupling_nucleus": "31P",
+    "coupling_hz": 2.8
+   },
+   {
+    "shift_ppm": 128.6,
+    "multiplicity": "d",
+    "coupling_nucleus": "31P",
+    "coupling_hz": 12.1
+   }
+  ]
+ },
+ "reference_metadata": {
+  "diagnostic_31P": {
+   "nucleus": "31P",
+   "proton_decoupled": true,
+   "field_mhz": 121.5,
+   "shift_ppm": 29.1
+  }
+ },
+ "diagnostic_note": "The published pure-TPPO reference also reports 31P{1H} at 29.1 ppm (121.5 MHz, CDCl3). A separate phosphorus measurement could help distinguish TPPO from overlapping aromatic proton signals; the current Wittig sample has only a proton experiment.",
+ "model_prediction": false,
+ "trace_available": false,
+ "atom_assignments_available": false,
+ "limitations": [
+  "External published pure-compound reference; not an observation from the current crude",
+  "Only reported shift regions and centers are available here; no measured intensity array",
+  "Proton weights are published proton counts, not measured concentrations in the crude",
+  "Aromatic overlap with other candidates is nonspecific and cannot confirm TPPO",
+  "Published magnetic fields differ from a 500 MHz proton crude; no multiplet trace is reconstructed",
+  "No atom assignments are inferred from these tabulated measurements"
+ ]
+}

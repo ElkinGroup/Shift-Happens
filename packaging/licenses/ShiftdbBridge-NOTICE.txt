@@ -1,0 +1,20 @@
+The nmrshiftdb2 bridge: scripts/ShiftdbBridge.java and the classes compiled from it in
+scripts/bridge/java8 and scripts/bridge/java17.
+
+Copyright (c) 2026 Massachusetts Institute of Technology
+
+The bridge calls the nmrshiftdb2 predictor (PredictionTool.predict()) and CDK classes inside one Java
+process, so with the predictor it forms one program. The predictor is licensed under the GNU Affero General
+Public License, version 3 (AGPL-3.0), so the bridge is released under the same terms:
+
+  This program is free software: you can redistribute it and/or modify it under the terms of the GNU Affero
+  General Public License as published by the Free Software Foundation, either version 3 of the License, or (at
+  your option) any later version.
+
+  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the
+  implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Affero General Public
+  License for more details. See AGPL-3.0.txt in this folder (or https://www.gnu.org/licenses/agpl-3.0.html) for the full text.
+
+The rest of Shift Happens runs the bridge as a separate process, exchanging file paths and a JSON file
+through a pipe, and is under the MIT License (LICENSE at the top of the repository; LICENSE.txt in the
+licenses folder of an installed copy).

@@ -1,0 +1,9 @@
+{"readable": true, "problem": "The fifth line is hard to read.", "title": "Wittig test page",
+ "compounds": [
+  {"role": "starting material", "name": "benzaldehyde", "smiles": "O=Cc1ccccc1", "drawn": true, "certain": true, "amount": "0.50 mmol", "equivalents": 1.0},
+  {"role": "reagent", "name": "Ph3P=CHCO2Me", "smiles": "COC(=O)C=P(c1ccccc1)(c1ccccc1)c1ccccc1", "drawn": false, "certain": false, "amount": "0.60 mmol", "equivalents": 1.2},
+  {"role": "solvent", "name": "DCM", "smiles": "", "drawn": false, "certain": false, "amount": "2.0 mL", "equivalents": null},
+  {"role": "product", "name": "methyl cinnamate", "smiles": "COC(=O)/C=C/c1ccccc1", "drawn": true, "certain": true, "amount": "", "equivalents": null},
+  {"role": "internal standard", "name": "TMB", "smiles": "", "drawn": false, "certain": false, "amount": "0.10 mmol", "equivalents": null},
+  {"role": "reagent", "name": "Xq-7", "smiles": "", "drawn": true, "certain": false, "amount": "", "equivalents": null}],
+ "conditions": {"temperature": "rt", "time": "16 h", "light": "", "atmosphere": "N2", "workup": "filtered through silica", "other": ""}}

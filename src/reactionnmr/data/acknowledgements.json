@@ -1,0 +1,450 @@
+{
+  "schema_version": 1,
+  "built": "2026-11-22",
+  "fields": {
+    "name": "what the item is called",
+    "use": "what the app uses it for, one short phrase",
+    "status": "shipped = installed with the app (in the kit, or fetched by its install script); called = reached over the internet (a language model only when the chemist chooses it; PubChem after an analysis, only once switched on in About or by the app's one-time question); optional = code present, a separate runtime or account needed, not reachable from the current window",
+    "licence": "licence words as in packaging/licenses/INVENTORY.md",
+    "citations": "ACS style, each matched to its Crossref or DataCite record; doi or url; key = the reference's BibTeX key"
+  },
+  "groups": [
+    {
+      "title": "Chemical-shift prediction",
+      "items": [
+        {
+          "name": "CSP5",
+          "use": "predicts the 1H and 13C shifts of every listed compound, with solvent models and uncertainty ranges",
+          "status": "shipped",
+          "licence": "MIT (csp5 0.2.19)",
+          "citations": [
+            {
+              "acs": "Rowlands, J. B.; Lewis, R. J.; Howe, P.; Goodman, J. M. CSP5: Large-Scale Neural Chemical Shift Prediction from 2.5 Million Experimental NMR Spectra. ChemRxiv 2026. DOI: 10.26434/chemrxiv.15001823/v1.",
+              "doi": "10.26434/chemrxiv.15001823/v1",
+              "key": "rowlands2026csp5"
+            },
+            {
+              "acs": "Kotlyarov, R.; Howarth, A.; Goodman, J. M. DP5 without DFT: Uncertainty-Calibrated Graph Neural Net Accelerates Structure Confirmation via NMR. Chem. Sci. 2026, 17, 9138–9147. DOI: 10.1039/d5sc06988b.",
+              "doi": "10.1039/d5sc06988b",
+              "key": "kotlyarov2026dp5"
+            }
+          ]
+        },
+        {
+          "name": "NMRNet",
+          "use": "predicts 1H and 13C shifts of boron compounds",
+          "status": "shipped",
+          "licence": "MIT (code); CC BY 4.0 (weights)",
+          "citations": [
+            {
+              "acs": "Xu, F.; Guo, W.; Wang, F.; Yao, L.; Wang, H.; Tang, F.; Gao, Z.; Zhang, L.; E, W.; Tian, Z.-Q.; Cheng, J. Toward a Unified Benchmark and Framework for Deep Learning-Based Prediction of Nuclear Magnetic Resonance Chemical Shifts. Nat. Comput. Sci. 2025, 5, 292–300. DOI: 10.1038/s43588-025-00783-z.",
+              "doi": "10.1038/s43588-025-00783-z",
+              "key": "xu2025toward"
+            },
+            {
+              "acs": "Xu, F.; Guo, W.; Wang, F.; Yao, L.; Wang, H.; Tang, F.; et al. NMRNet model weights (liquid 1H and 13C, fold 0). Zenodo 2026. DOI: 10.5281/zenodo.19142375.",
+              "doi": "10.5281/zenodo.19142375",
+              "key": "xu2026nmrnetweights"
+            }
+          ]
+        },
+        {
+          "name": "Uni-Core",
+          "use": "the model code NMRNet runs on",
+          "status": "shipped",
+          "licence": "MIT",
+          "citations": [
+            {
+              "acs": "DP Technology. Uni-Core: A Distributed PyTorch Framework, revision ace6fae. https://github.com/dptech-corp/Uni-Core (accessed 2026-11-22).",
+              "url": "https://github.com/dptech-corp/Uni-Core",
+              "key": "dptech2022unicore"
+            }
+          ]
+        },
+        {
+          "name": "nmrshiftdb2 database and predictor",
+          "use": "independent reference check and fallback for predicted shifts; 19F shift tables from its assigned spectra; its measured 1H and 13C spectra of listed compounds, given to the language model beside the predicted shifts",
+          "status": "shipped",
+          "licence": "AGPL-3.0 (predictor); nmrshiftdb2 Database License (data)",
+          "citations": [
+            {
+              "acs": "Kuhn, S.; Schlörer, N. E. Facilitating Quality Control for Spectra Assignments of Small Organic Molecules: nmrshiftdb2 – a Free In-House NMR Database with Integrated LIMS for Academic Service Laboratories. Magn. Reson. Chem. 2015, 53, 582–589. DOI: 10.1002/mrc.4263.",
+              "doi": "10.1002/mrc.4263",
+              "key": "kuhn2015facilitating"
+            },
+            {
+              "acs": "Steinbeck, C.; Krause, S.; Kuhn, S. NMRShiftDB—Constructing a Free Chemical Information System with Open-Source Components. J. Chem. Inf. Comput. Sci. 2003, 43, 1733–1739. DOI: 10.1021/ci0341363.",
+              "doi": "10.1021/ci0341363",
+              "key": "steinbeck2003nmrshiftdb"
+            },
+            {
+              "acs": "Kuhn, S.; Egert, B.; Neumann, S.; Steinbeck, C. Building Blocks for Automated Elucidation of Metabolites: Machine Learning Methods for NMR Prediction. BMC Bioinf. 2008, 9, 400. DOI: 10.1186/1471-2105-9-400.",
+              "doi": "10.1186/1471-2105-9-400",
+              "key": "kuhn2008building"
+            },
+            {
+              "acs": "Bremser, W. HOSE—A Novel Substructure Code. Anal. Chim. Acta 1978, 103, 355–365. DOI: 10.1016/S0003-2670(01)83100-7.",
+              "doi": "10.1016/S0003-2670(01)83100-7",
+              "key": "bremser1978hose"
+            },
+            {
+              "acs": "Kuhn, S.; et al. nmrshiftdb2 predictor, SVN revision 2665. https://sourceforge.net/projects/nmrshiftdb2/ (accessed 2026-11-22).",
+              "url": "https://sourceforge.net/projects/nmrshiftdb2/",
+              "key": "kuhn2026nmrshiftdb2predictor"
+            }
+          ]
+        },
+        {
+          "name": "Chemistry Development Kit (CDK)",
+          "use": "the cheminformatics library inside the nmrshiftdb2 predictor",
+          "status": "shipped",
+          "licence": "LGPL-2.1",
+          "citations": [
+            {
+              "acs": "Willighagen, E. L.; Mayfield, J. W.; Alvarsson, J.; Berg, A.; Carlsson, L.; Jeliazkova, N.; Kuhn, S.; Pluskal, T.; Rojas-Chertó, M.; Spjuth, O.; Torrance, G.; Evelo, C. T.; Guha, R.; Steinbeck, C. The Chemistry Development Kit (CDK) v2.0: Atom Typing, Depiction, Molecular Formulas, and Substructure Searching. J. Cheminf. 2017, 9, 33. DOI: 10.1186/s13321-017-0220-4.",
+              "doi": "10.1186/s13321-017-0220-4",
+              "key": "willighagen2017chemistry"
+            }
+          ]
+        },
+        {
+          "name": "Eclipse Temurin (OpenJDK 8)",
+          "use": "the Java runtime the nmrshiftdb2 predictor runs in",
+          "status": "shipped",
+          "licence": "GPL-2.0 with Classpath exception",
+          "citations": [
+            {
+              "acs": "Eclipse Adoptium. Eclipse Temurin OpenJDK 8 Runtime, version 8u504-b01. https://adoptium.net (accessed 2026-11-22).",
+              "url": "https://adoptium.net",
+              "key": "adoptium2026temurin"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Language model",
+      "items": [
+        {
+          "name": "Claude Fable 5.2 (Anthropic)",
+          "use": "optional Full analysis and single questions about a result: works through the spectra, proposes compounds not on the list and experiments that would settle open ones; every proposal is judged by the app's own rules",
+          "status": "called",
+          "licence": "Anthropic commercial terms (the chemist's own API key, or copy and paste)",
+          "citations": [
+            {
+              "acs": "Anthropic. Claude Fable 5.2 and Mythos 5.2 System Card; Anthropic, 2026. https://www.anthropic.com/document/claude-fable-5-2-mythos-5-2-system-card (accessed 2026-11-22).",
+              "url": "https://www.anthropic.com/document/claude-fable-5-2-mythos-5-2-system-card",
+              "key": "anthropic2026fable52"
+            }
+          ],
+          "note": "Anthropic publishes no preferred citation format; the system card linked from its release post of November 9, 2026 is cited. Model identifier claude-fable-5-2."
+        },
+        {
+          "name": "Claude Opus 5.5 (Anthropic)",
+          "use": "optional consultation of the Quick analysis, the chat, and the reading of a picture of a scheme or a spectrum",
+          "status": "called",
+          "licence": "Anthropic commercial terms (the chemist's own API key, or copy and paste)",
+          "citations": [],
+          "note": "Model identifier claude-opus-5-5."
+        },
+        {
+          "name": "Anthropic Python SDK",
+          "use": "sends the requests to the language model",
+          "status": "shipped",
+          "licence": "Apache-2.0",
+          "citations": [
+            {
+              "acs": "Anthropic. Anthropic Python SDK, version 2.12.0. https://github.com/anthropics/anthropic-sdk-python (accessed 2026-11-22).",
+              "url": "https://github.com/anthropics/anthropic-sdk-python",
+              "key": "anthropic2026sdk"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Data shipped with the app",
+      "items": [
+        {
+          "name": "PubChem",
+          "use": "after an analysis, says which listed compounds are known (literature and patent counts, vendor listings, NMR entries); asked by InChIKey, only once switched on in About or by the app's one-time question",
+          "status": "called",
+          "licence": "public domain (PubChem's own computed data and counts)",
+          "citations": [
+            {
+              "acs": "Kim, S.; Chen, J.; Cheng, T.; Gindulyte, A.; et al. PubChem 2025 Update. Nucleic Acids Res. 2025, 53, D1516–D1525. DOI: 10.1093/nar/gkae1059.",
+              "doi": "10.1093/nar/gkae1059",
+              "key": "kim2025pubchem"
+            }
+          ]
+        },
+        {
+          "name": "Chemical reactions from US patents (Lowe)",
+          "use": "the reagent by-product table and the 91,378 compounds of the signal-group lookup",
+          "status": "shipped",
+          "licence": "CC0-1.0",
+          "citations": [
+            {
+              "acs": "Lowe, D. Chemical Reactions from US Patents (1976–Sep2016). figshare 2017. DOI: 10.6084/m9.figshare.5104873.",
+              "doi": "10.6084/m9.figshare.5104873",
+              "key": "lowe2017chemical"
+            },
+            {
+              "acs": "Lowe, D. M. Extraction of Chemical Structures and Reactions from the Literature. Ph.D. Thesis, University of Cambridge, 2012. DOI: 10.17863/CAM.16293.",
+              "doi": "10.17863/CAM.16293",
+              "key": "lowe2012extraction"
+            }
+          ]
+        },
+        {
+          "name": "Trace-impurity shift tables (Fulmer et al.)",
+          "use": "measured 1H and 13C shifts of solvents and common impurities in 12 deuterated solvents",
+          "status": "shipped",
+          "licence": "published values, cited",
+          "citations": [
+            {
+              "acs": "Fulmer, G. R.; Miller, A. J. M.; Sherden, N. H.; Gottlieb, H. E.; Nudelman, A.; Stoltz, B. M.; Bercaw, J. E.; Goldberg, K. I. NMR Chemical Shifts of Trace Impurities: Common Laboratory Solvents, Organics, and Gases in Deuterated Solvents Relevant to the Organometallic Chemist. Organometallics 2010, 29, 2176–2179. DOI: 10.1021/om100106e.",
+              "doi": "10.1021/om100106e",
+              "key": "fulmer2010nmr"
+            }
+          ]
+        },
+        {
+          "name": "Wikidata",
+          "use": "names, synonyms and CAS numbers of the common-compound search",
+          "status": "shipped",
+          "licence": "CC0-1.0",
+          "citations": [
+            {
+              "acs": "Vrandečić, D.; Krötzsch, M. Wikidata: A Free Collaborative Knowledgebase. Commun. ACM 2014, 57 (10), 78–85. DOI: 10.1145/2629489.",
+              "doi": "10.1145/2629489",
+              "key": "vrandecic2014wikidata"
+            }
+          ]
+        },
+        {
+          "name": "EPA DSSTox (CompTox Chemicals Dashboard)",
+          "use": "checks the CAS numbers of the common-compound search and adds reagents",
+          "status": "shipped",
+          "licence": "CC0-1.0",
+          "citations": [
+            {
+              "acs": "U.S. Environmental Protection Agency, Center for Computational Toxicology and Exposure. Distributed Structure-Searchable Toxicity (DSSTox) Database, release of 2025-12-09. DOI: 10.23645/epacomptox.5588566.",
+              "doi": "10.23645/epacomptox.5588566",
+              "key": "epa2025dsstox"
+            },
+            {
+              "acs": "Williams, A. J.; Grulke, C. M.; Edwards, J.; McEachran, A. D.; Mansouri, K.; Baker, N. C.; Patlewicz, G.; Shah, I.; Wambaugh, J. F.; Judson, R. S.; Richard, A. M. The CompTox Chemistry Dashboard: A Community Data Resource for Environmental Chemistry. J. Cheminf. 2017, 9, 61. DOI: 10.1186/s13321-017-0247-6.",
+              "doi": "10.1186/s13321-017-0247-6",
+              "key": "williams2017comptox"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Software the app is built with",
+      "items": [
+        {
+          "name": "RDKit",
+          "use": "reads and writes structures; formulas, masses and the candidate pool's reactions",
+          "status": "shipped",
+          "licence": "BSD-3-Clause",
+          "citations": [
+            {
+              "acs": "Landrum, G.; et al. RDKit: Open-Source Cheminformatics, version 2026.03.6. Zenodo. DOI: 10.5281/zenodo.591637. https://www.rdkit.org (accessed 2026-11-22).",
+              "doi": "10.5281/zenodo.591637",
+              "url": "https://www.rdkit.org",
+              "key": "landrum2026rdkit"
+            }
+          ]
+        },
+        {
+          "name": "Ketcher",
+          "use": "the structure editor in the Draw tab",
+          "status": "shipped",
+          "licence": "Apache-2.0",
+          "citations": [
+            {
+              "acs": "Karulin, B.; Kozhevnikov, M. Ketcher: Web-Based Chemical Structure Editor. J. Cheminf. 2011, 3 (Suppl 1), P3. DOI: 10.1186/1758-2946-3-S1-P3.",
+              "doi": "10.1186/1758-2946-3-S1-P3",
+              "key": "karulin2011ketcher"
+            },
+            {
+              "acs": "EPAM Systems. Ketcher, version 3.21.0. https://github.com/epam/ketcher (accessed 2026-11-22).",
+              "url": "https://github.com/epam/ketcher",
+              "key": "epam2026ketcher"
+            }
+          ]
+        },
+        {
+          "name": "Qt for Python (PySide6) and Qt",
+          "use": "the window",
+          "status": "shipped",
+          "licence": "LGPL-3.0-only (chosen of LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only); Qt WebEngine includes Chromium (BSD-3-Clause and the licenses of its third-party parts)",
+          "citations": [
+            {
+              "acs": "The Qt Company. Qt for Python (PySide6), version 6.11.2. https://doc.qt.io/qtforpython-6/ (accessed 2026-11-22).",
+              "url": "https://doc.qt.io/qtforpython-6/",
+              "key": "qt2026pyside6"
+            }
+          ]
+        },
+        {
+          "name": "PyQtGraph",
+          "use": "the spectrum viewers",
+          "status": "shipped",
+          "licence": "MIT",
+          "citations": [
+            {
+              "acs": "Campagnola, L.; et al. PyQtGraph: Scientific Graphics and GUI Library for Python, version 0.14.0. https://www.pyqtgraph.org (accessed 2026-11-22).",
+              "url": "https://www.pyqtgraph.org",
+              "key": "campagnola2026pyqtgraph"
+            }
+          ]
+        },
+        {
+          "name": "nmrglue",
+          "use": "reads Bruker, JCAMP-DX and other NMR files",
+          "status": "shipped",
+          "licence": "BSD-3-Clause",
+          "citations": [
+            {
+              "acs": "Helmus, J. J.; Jaroniec, C. P. Nmrglue: An Open Source Python Package for the Analysis of Multidimensional NMR Data. J. Biomol. NMR 2013, 55, 355–367. DOI: 10.1007/s10858-013-9718-x.",
+              "doi": "10.1007/s10858-013-9718-x",
+              "key": "helmus2013nmrglue"
+            }
+          ]
+        },
+        {
+          "name": "rainbow",
+          "use": "reads Agilent LC-MS data",
+          "status": "shipped",
+          "licence": "LGPL-3.0-or-later",
+          "citations": [
+            {
+              "acs": "Shi, E.; Kwan, E. E. rainbow: Python Library for Reading Chromatography and Mass Spectrometry Binary Files, rainbow-api version 1.5.5. https://github.com/evanyeyeye/rainbow (accessed 2026-11-22).",
+              "url": "https://github.com/evanyeyeye/rainbow",
+              "key": "shi2026rainbow"
+            }
+          ]
+        },
+        {
+          "name": "imagecodecs",
+          "use": "decodes the JPEG 2000 spectra inside Mnova files",
+          "status": "shipped",
+          "licence": "BSD-3-Clause",
+          "citations": [
+            {
+              "acs": "Gohlke, C. imagecodecs: Image Transformation, Compression, and Decompression Codecs, version 2026.11.11. https://github.com/cgohlke/imagecodecs (accessed 2026-11-22).",
+              "url": "https://github.com/cgohlke/imagecodecs",
+              "key": "gohlke2026imagecodecs"
+            }
+          ]
+        },
+        {
+          "name": "NumPy",
+          "use": "numerical arrays throughout",
+          "status": "shipped",
+          "licence": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+          "citations": [
+            {
+              "acs": "Harris, C. R.; Millman, K. J.; van der Walt, S. J.; Gommers, R.; Virtanen, P.; Cournapeau, D.; Wieser, E.; Taylor, J.; Berg, S.; Smith, N. J.; et al. Array Programming with NumPy. Nature 2020, 585, 357–362. DOI: 10.1038/s41586-020-2649-2.",
+              "doi": "10.1038/s41586-020-2649-2",
+              "key": "harris2020array"
+            }
+          ]
+        },
+        {
+          "name": "SciPy",
+          "use": "peak picking, peak matching (assignment) and smoothing",
+          "status": "shipped",
+          "licence": "BSD-3-Clause",
+          "citations": [
+            {
+              "acs": "Virtanen, P.; Gommers, R.; Oliphant, T. E.; Haberland, M.; Reddy, T.; Cournapeau, D.; Burovski, E.; Peterson, P.; Weckesser, W.; Bright, J.; et al. SciPy 1.0: Fundamental Algorithms for Scientific Computing in Python. Nat. Methods 2020, 17, 261–272. DOI: 10.1038/s41592-019-0686-2.",
+              "doi": "10.1038/s41592-019-0686-2",
+              "key": "virtanen2020scipy"
+            }
+          ]
+        },
+        {
+          "name": "contourpy",
+          "use": "contour lines of 2D spectra",
+          "status": "shipped",
+          "licence": "BSD-3-Clause",
+          "citations": [
+            {
+              "acs": "ContourPy Developers. ContourPy, version 1.4.0. https://github.com/contourpy/contourpy (accessed 2026-11-22).",
+              "url": "https://github.com/contourpy/contourpy",
+              "key": "contourpy2026"
+            }
+          ]
+        },
+        {
+          "name": "PyTorch",
+          "use": "runs CSP5 and NMRNet on the CPU",
+          "status": "shipped",
+          "licence": "BSD-3-Clause and the licenses of its bundled parts",
+          "citations": [
+            {
+              "acs": "Paszke, A.; Gross, S.; Massa, F.; Lerer, A.; Bradbury, J.; Chanan, G.; Killeen, T.; Lin, Z.; Gimelshein, N.; Antiga, L.; et al. PyTorch: An Imperative Style, High-Performance Deep Learning Library. arXiv 2019, 1912.01703. DOI: 10.48550/arXiv.1912.01703.",
+              "doi": "10.48550/arXiv.1912.01703",
+              "key": "paszke2019pytorch"
+            }
+          ]
+        },
+        {
+          "name": "pandas and scikit-learn",
+          "use": "loaded by CSP5's prediction code",
+          "status": "shipped",
+          "licence": "BSD-3-Clause",
+          "citations": [
+            {
+              "acs": "McKinney, W. Data Structures for Statistical Computing in Python. In Proceedings of the 9th Python in Science Conference; van der Walt, S., Millman, J., Eds.; 2010; pp 56–61. DOI: 10.25080/Majora-92bf1922-00a.",
+              "doi": "10.25080/Majora-92bf1922-00a",
+              "key": "mckinney2010data"
+            },
+            {
+              "acs": "Pedregosa, F.; Varoquaux, G.; Gramfort, A.; Michel, V.; Thirion, B.; Grisel, O.; Blondel, M.; Prettenhofer, P.; Weiss, R.; Dubourg, V.; et al. Scikit-learn: Machine Learning in Python. J. Mach. Learn. Res. 2011, 12, 2825–2830.",
+              "url": "https://jmlr.org/papers/v12/pedregosa11a.html",
+              "key": "pedregosa2011scikit"
+            }
+          ]
+        }
+      ],
+      "note": "Each package arrives with its own license files when the install kit fetches it; the licenses folder beside the program holds the app's own license (LICENSE.txt), the GNU license texts, the nmrshiftdb2 Database License and INVENTORY.md, which lists every component with its licence and what it obliges."
+    },
+    {
+      "title": "Optional prediction route (code present, not reachable from the current window)",
+      "items": [
+        {
+          "name": "MagNET",
+          "use": "older local shift-prediction route",
+          "status": "optional",
+          "licence": "MIT",
+          "citations": [
+            {
+              "acs": "Adams, K.; Wagen, C. C.; Wolford, J.; Sak, M. H.; Saurí, J.; Feng, Z.; Bhadauria, A. S.; Bailey, M. A.; Downs, J. S.; Li, S. Z.; Liu, A. I.; Smidt, T.; Paton, R. S.; Liu, R. Y.; Coley, C. W.; Kwan, E. E. Chemical Shift Prediction Beyond the Electronic Structure Limit. Submitted, 2026. https://github.com/ekwan/MagNET (accessed 2026-11-22).",
+              "url": "https://github.com/ekwan/MagNET",
+              "key": "adams2026chemical"
+            }
+          ]
+        },
+        {
+          "name": "AIMNet2",
+          "use": "geometries for the MagNET route",
+          "status": "optional",
+          "licence": "MIT",
+          "citations": [
+            {
+              "acs": "Anstine, D. M.; Zubatyuk, R.; Isayev, O. AIMNet2: A Neural Network Potential to Meet Your Neutral, Charged, Organic, and Elemental-Organic Needs. Chem. Sci. 2025, 16, 10228–10244. DOI: 10.1039/D4SC08572H.",
+              "doi": "10.1039/D4SC08572H",
+              "key": "anstine2025aimnet2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

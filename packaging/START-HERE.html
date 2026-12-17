@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Install Shift Happens</title>
+<!-- The kits' START-HERE.html, rendered by packaging/windows/make_delivery.py (for both kits' make_kit.py): {{VERSION}}
+     and {{INSTALLER}} are filled in and the other platform's block is left out. It sits beside the user-guide folder in
+     the kit, a copy of src/reactionnmr/user_guide. -->
+<link rel="stylesheet" href="user-guide/guide.css">
+</head>
+<body>
+<header class="top">
+  <div class="inner">
+    <img src="user-guide/images/logo.svg" alt="">
+    <div>
+      <h1>Install Shift Happens {{VERSION}}</h1>
+      <p>Then open the <a href="user-guide/quick-start.html">one-page quick start</a> or the <a href="user-guide/index.html">full guide</a>. The newest kit and these steps are always on the <a href="https://github.com/ElkinGroup/Shift-Happens">Shift Happens page on GitHub</a>.</p>
+    </div>
+  </div>
+</header>
+<div class="layout single">
+<main>
+<p class="lead">Shift Happens compares the NMR spectra of a crude reaction mixture with the shifts predicted for every
+  compound the reaction could contain, and says which are there.</p>
+<!--windows-kit-->
+<section>
+  <h2>Windows 10 or 11 (64-bit)</h2>
+  <ol class="steps">
+    <li>Double-click the zip you downloaded (in your Downloads folder) to open it, then double-click
+      <span class="ui">{{INSTALLER}}</span>. If Windows says the program may need the other files in the zip, click
+      <span class="ui">Run</span>: the installer unpacks the zip itself. (Extracting it first, with right-click,
+      <span class="ui">Extract All…</span>, <span class="ui">Extract</span>, works too.)</li>
+    <li>Windows shows its own blue screen, <span class="ui">Windows protected your PC</span>, because the installer is
+      new and not signed. Click <span class="ui">More info</span>, then <span class="ui">Run anyway</span>.
+      <figure><img src="user-guide/images/install-windows-smartscreen.svg" alt="Windows' SmartScreen screen twice: first with the More info link circled, then with App: Install Shift Happens.exe, Publisher: Unknown publisher and the Run anyway button circled">
+        <figcaption>Windows' screen, drawn here (yours may look slightly different). Your company's settings may
+          leave out Run anyway; then ask whoever looks after your computer.</figcaption></figure></li>
+    <li>The installer's window does the rest by itself, with no questions and no administrator rights: it gets its
+      own Python, the app's packages (about 520 MB) and the shift prediction models (about 760 MB), showing the
+      speed and the time left. About 10 to 25 minutes on a fast connection. A dropped connection is picked up again
+      where it stopped; keep the computer plugged in and awake (the window keeps it from sleeping on its own).
+      <figure><img src="user-guide/images/install-windows.png" alt="The installer window: Getting Python and Installing packages ticked, Getting shift prediction models in progress, a blue progress bar, 878 MB of 1.3 GB at 6.4 MB/s, about a minute left, and a Cancel button"></figure></li>
+    <li>When it is done, Shift Happens opens by itself. Next time, open it from its desktop icon or the Start menu
+      (press the <kbd>Windows</kbd> key and type <code>Shift Happens</code>). To keep it on the taskbar, right-click
+      it in the Start menu and choose <span class="ui">Pin to taskbar</span>.</li>
+  </ol>
+  <p>If something goes wrong that the installer cannot get round by itself, its window says what in one sentence.
+    <span class="ui">Try again</span> carries on from where it stopped; <span class="ui">Copy details</span> copies what
+    to attach to a report on GitHub Issues. It needs about 6 GB of free disk space and keeps about 2.6 GB, in
+    <code>%LOCALAPPDATA%\Shift Happens\program</code> (every step recorded in <code>install.log</code> there). More in
+    <a href="user-guide/index.html#windows">Install on Windows</a>.</p>
+  <details><summary>Update or remove it</summary><div>
+    <p>Updates appear on the start screen as a banner with <span class="ui">Update now</span>: click it, and the app installs
+      everything the new version needs and restarts into it. To remove Shift Happens: <span class="ui">Settings</span> >
+      <span class="ui">Apps</span> > <span class="ui">Installed apps</span>, find Shift Happens, click
+      <span class="ui">…</span> > <span class="ui">Uninstall</span>. Your experiments, the compound library and a saved
+      API key are kept.</p>
+  </div></details>
+</section>
+<!--/windows-kit-->
+<!--macos-->
+<section>
+  <h2>Mac</h2>
+  <p>A Mac with Apple silicon (M1 or later) and macOS 14 or later, or an Intel Mac with macOS 13.3 or later. The same
+    kit serves both; the installer finds out which Mac it is on. No Terminal and no administrator rights are needed.</p>
+  <ol class="steps">
+    <li>Open this folder (<code>ShiftHappens-{{VERSION}}-macos-kit</code>, in Downloads). Safari unzips the download
+      for you; with another browser, double-click the zip first.</li>
+    <li>Open <span class="ui">Install Shift Happens</span>. Shift Happens is not signed by Apple, so the first time
+      macOS asks you to confirm, once:
+      <ul>
+        <li><strong>A box says Install Shift Happens Not Opened, with only Move to Trash and Done</strong>
+          (macOS 15 or later; nothing is wrong with the kit): click <span class="ui">Done</span>. Then open
+          <span class="ui">System Settings</span> (Apple menu) &gt; <span class="ui">Privacy &amp;
+          Security</span>, scroll down to <span class="ui">Security</span>, click <span class="ui">Open
+          Anyway</span> beside Install Shift Happens, then <span class="ui">Open Anyway</span> again and enter your
+          Mac's password or use Touch ID. Do this within an hour of the warning; after that, double-click Install
+          Shift Happens again first.
+          <figure><a href="user-guide/images/mac-not-opened.svg" title="Open the picture at full size"><img src="user-guide/images/mac-not-opened.svg" alt="Mock-up of the warning: Install Shift Happens Not Opened; click Done"></a></figure>
+          <figure><a href="user-guide/images/mac-open-anyway.svg" title="Open the picture at full size"><img src="user-guide/images/mac-open-anyway.svg" alt="Mock-up of System Settings, Privacy and Security: Install Shift Happens was blocked; click Open Anyway"></a></figure>
+          <figure><a href="user-guide/images/mac-open-anyway-confirm.svg" title="Open the picture at full size"><img src="user-guide/images/mac-open-anyway-confirm.svg" alt="Mock-up of the question that follows; click Open Anyway, then your password or Touch ID"></a></figure>
+          Or, instead, in Terminal: <code>xattr -dr com.apple.quarantine ~/Downloads/ShiftHappens-{{VERSION}}-macos-kit</code>
+          and press Return; Install Shift Happens then opens with a double-click.</li>
+        <li><strong>macOS 13 or 14:</strong> Control-click (or right-click) <span class="ui">Install Shift
+          Happens</span>, choose <span class="ui">Open</span>, then click <span class="ui">Open</span>.
+          <figure><a href="user-guide/images/mac-right-click-open.svg" title="Open the picture at full size"><img src="user-guide/images/mac-right-click-open.svg" alt="Mock-up: Control-click the app, choose Open, then Open in the question"></a></figure></li>
+      </ul>
+      Only the installer asks: the Shift Happens app it makes opens without a warning.</li>
+    <li>Wait while the installer's window shows each step, with a progress bar, the speed and the time left:
+      10 to 60 minutes, depending on the connection (it downloads about 1.5 GB and needs up to 6 GB of disk space).
+      You can use the Mac meanwhile; it stays awake. <span class="ui">Cancel</span> stops it; a first installation
+      is then removed again. If the installer cannot work from its window, it opens a Terminal window by itself,
+      about 10 seconds after you opened it, and installs there instead; leave that window open until it says
+      Shift Happens is installed.
+      <figure><a href="user-guide/images/mac-installer-window.svg" title="Open the picture at full size"><img src="user-guide/images/mac-installer-window.svg" alt="Mock-up of the installer's window: Step 4 of 5, a progress bar, megabytes, speed, time left and Cancel"></a></figure></li>
+    <li>When it is done, Shift Happens opens by itself. Next time, open it from the Applications folder in your home
+      folder, or press <kbd>Command</kbd>-<kbd>Space</kbd> and type <code>Shift Happens</code>.</li>
+  </ol>
+  <p>If something fails after the installer has tried again by itself, its window says what happened in one
+    sentence, with <span class="ui">Try again</span> (it carries on where it stopped) and <span class="ui">Copy
+    details</span> (paste them into an email to whoever gave you the kit). More in
+    <a href="user-guide/index.html#mac">Install on a Mac</a>.</p>
+  <details><summary>Update or remove it</summary><div>
+    <p>Updates appear on the start screen as a banner with <span class="ui">Update now</span>; the app installs them itself, new
+      packages and models included, with the same kind of progress window. To remove Shift Happens, open
+      <span class="ui">Uninstall Shift Happens</span> in the Applications folder in your home folder. Your
+      experiments, the compound library and a saved API key (in the macOS Keychain) are kept.</p>
+  </div></details>
+</section>
+<!--/macos-->
+</main>
+</div>
+</body>
+</html>

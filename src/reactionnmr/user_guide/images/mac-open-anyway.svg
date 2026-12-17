@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 300" font-family="-apple-system, 'Helvetica Neue', Arial, sans-serif" role="img" aria-label="Mock-up of System Settings, Privacy and Security: under Security, the line saying Install Shift Happens was blocked, with the Open Anyway button marked 2">
+  <rect width="560" height="300" fill="#e9e9ee"/>
+  <rect x="10" y="10" width="540" height="262" rx="12" fill="#fbfbfd" stroke="#c9c9d0"/>
+  <rect x="10" y="10" width="150" height="262" rx="12" fill="#efeff3"/>
+  <circle cx="30" cy="28" r="5" fill="#ff5f57"/><circle cx="46" cy="28" r="5" fill="#febc2e"/><circle cx="62" cy="28" r="5" fill="#28c840"/>
+  <text x="26" y="64" font-size="11" fill="#555">Wi-Fi</text>
+  <text x="26" y="86" font-size="11" fill="#555">General</text>
+  <text x="26" y="108" font-size="11" fill="#555">Appearance</text>
+  <rect x="18" y="118" width="134" height="22" rx="6" fill="#2f7bf5"/>
+  <text x="26" y="133" font-size="11" fill="#fff">Privacy &amp; Security</text>
+  <text x="26" y="156" font-size="11" fill="#555">Desktop &amp; Dock</text>
+  <text x="180" y="44" font-size="15" font-weight="700">Privacy &amp; Security</text>
+  <text x="180" y="72" font-size="10.5" fill="#777">(scroll down past the list of permissions)</text>
+  <text x="180" y="104" font-size="12" font-weight="700">Security</text>
+  <rect x="180" y="114" width="352" height="96" rx="8" fill="#fff" stroke="#dedee4"/>
+  <text x="194" y="136" font-size="11">Allow applications from</text>
+  <text x="194" y="152" font-size="11" fill="#777">App Store &amp; Known Developers</text>
+  <line x1="194" y1="164" x2="518" y2="164" stroke="#ececf0"/>
+  <text x="194" y="186" font-size="11">“Install Shift Happens” was blocked to</text>
+  <text x="194" y="200" font-size="11">protect your Mac.</text>
+  <rect x="424" y="176" width="94" height="24" rx="6" fill="#e4e4ea"/>
+  <text x="471" y="192" font-size="11.5" text-anchor="middle">Open Anyway</text>
+  <rect x="419" y="171" width="104" height="34" rx="8" fill="none" stroke="#e0452b" stroke-width="3"/>
+  <circle cx="471" cy="232" r="14" fill="#e0452b"/>
+  <text x="471" y="237" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">2</text>
+  <text x="300" y="237" font-size="11" fill="#b8341f">Click Open Anyway</text>
+  <text x="10" y="292" font-size="10" fill="#777">Mock-up drawn for this guide, not a screenshot; the wording on your Mac may differ slightly.</text>
+</svg>

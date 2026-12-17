@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 280" font-family="-apple-system, 'Helvetica Neue', Arial, sans-serif" role="img" aria-label="Mock-up of the installer's window: Step 4 of 5, Fetching the prediction models, a progress bar, megabytes, speed and time left, and a Cancel button">
+  <rect width="560" height="280" fill="#e9e9ee"/>
+  <rect x="20" y="16" width="520" height="236" rx="12" fill="#fbfbfd" stroke="#c9c9d0"/>
+  <circle cx="40" cy="34" r="5" fill="#d0d0d6"/><circle cx="56" cy="34" r="5" fill="#febc2e"/><circle cx="72" cy="34" r="5" fill="#d0d0d6"/>
+  <text x="280" y="38" font-size="12" fill="#444" text-anchor="middle">Install Shift Happens</text>
+  <text x="44" y="78" font-size="15" font-weight="700">Step 4 of 5: Fetching the prediction models</text>
+  <rect x="44" y="92" width="472" height="10" rx="5" fill="#e1e1e7"/>
+  <rect x="44" y="92" width="200" height="10" rx="5" fill="#2f7bf5"/>
+  <text x="44" y="124" font-size="11.5" fill="#777">322 MB of about 760 MB  ·  4.8 MB/s  ·  about 2 min left</text>
+  <text x="44" y="156" font-size="12.5">This takes 10 to 60 minutes, depending on the connection. You can</text>
+  <text x="44" y="172" font-size="12.5">use the Mac meanwhile; it stays awake until this is done.</text>
+  <rect x="396" y="206" width="120" height="28" rx="7" fill="#e4e4ea"/>
+  <text x="456" y="224" font-size="12" text-anchor="middle">Cancel</text>
+  <text x="10" y="272" font-size="10" fill="#777">Mock-up drawn for this guide from the installer's layout (packaging/macos/window.js), not a screenshot.</text>
+</svg>

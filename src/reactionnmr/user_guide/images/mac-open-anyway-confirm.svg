@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 300" font-family="-apple-system, 'Helvetica Neue', Arial, sans-serif" role="img" aria-label="Mock-up of the question that follows: open Install Shift Happens, with the Open Anyway button marked 3, then your Mac's password or Touch ID">
+  <rect width="560" height="300" fill="#e9e9ee"/>
+  <rect x="150" y="22" width="260" height="226" rx="14" fill="#fbfbfd" stroke="#c9c9d0"/>
+  <rect x="254" y="40" width="52" height="52" rx="12" fill="#2f6fb0"/>
+  <text x="280" y="74" font-size="22" fill="#fff" text-anchor="middle" font-weight="700">SH</text>
+  <text x="280" y="118" font-size="13" font-weight="700" text-anchor="middle">Open “Install Shift Happens”?</text>
+  <text x="280" y="140" font-size="10.5" fill="#444" text-anchor="middle">Apple is not able to verify it is free of</text>
+  <text x="280" y="154" font-size="10.5" fill="#444" text-anchor="middle">malware. Open it only if you trust its source.</text>
+  <rect x="170" y="172" width="220" height="26" rx="7" fill="#2f7bf5"/>
+  <text x="280" y="189" font-size="12" fill="#fff" text-anchor="middle">Open Anyway</text>
+  <rect x="166" y="168" width="228" height="34" rx="9" fill="none" stroke="#e0452b" stroke-width="3"/>
+  <rect x="170" y="208" width="220" height="26" rx="7" fill="#e4e4ea"/>
+  <text x="280" y="225" font-size="12" text-anchor="middle">Cancel</text>
+  <circle cx="420" cy="185" r="14" fill="#e0452b"/>
+  <text x="420" y="190" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">3</text>
+  <text x="438" y="182" font-size="11" fill="#b8341f">Click Open Anyway,</text>
+  <text x="438" y="196" font-size="11" fill="#b8341f">then your password</text>
+  <text x="438" y="210" font-size="11" fill="#b8341f">or Touch ID</text>
+  <text x="10" y="292" font-size="10" fill="#777">Mock-up drawn for this guide, not a screenshot; the wording on your Mac may differ slightly.</text>
+</svg>

@@ -1,0 +1,4 @@
+# Ketcher's files are a release's files, byte for byte (see SOURCE.txt there): no line-ending conversion.
+src/reactionnmr/ui/workbench/ketcher/** -text
+# Shell scripts run on macOS and Linux; a Windows checkout must not give them CRLF line endings.
+*.sh text eol=lf

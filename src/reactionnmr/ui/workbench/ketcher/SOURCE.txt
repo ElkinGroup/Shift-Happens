@@ -1,0 +1,52 @@
+Ketcher, the structure drawing editor of EPAM Systems, shown in the Draw tab of "Add a structure".
+
+Release:  v3.21.0 (published 2026-11-18), standalone build
+File:     ketcher-standalone-3.21.0.zip, 13050414 bytes
+Source:   https://github.com/epam/ketcher/releases/download/v3.21.0/ketcher-standalone-3.21.0.zip
+SHA-256:  215f5ac6cd280342df3ba3a4f8347e9b72c40ec5cc1e1e9fc2751de5b3e5c73c
+Licence:  Apache License 2.0 (LICENSE). NOTICE names the licences of what Ketcher itself includes; the
+          *.LICENSE.txt files beside the scripts are the bundler's notices for those parts.
+
+LICENSE and NOTICE are not in the zip. They are the files of the same name at the release's tag:
+  https://raw.githubusercontent.com/epam/ketcher/v3.21.0/LICENSE   SHA-256 3d54b234fa88c11d1d96380ff5fe29f3c5d8e1078ef914dfe8185ce4b1fbeac7
+  https://raw.githubusercontent.com/epam/ketcher/v3.21.0/NOTICE    SHA-256 ab82986438fc66fa2b40836415b734ff018b1e42ee3a18434b27bdf1c42eb368
+
+Every other file here is a file of the zip, unchanged, at the same path. To rebuild this folder, unpack the zip
+and delete the files listed under "Left out".
+
+Kept (12 files, 31.2 MB): what index.html loads.
+  favicon.ico
+  index.html
+  manifest.json
+  static/css/622.5b956bf4.chunk.css
+  static/css/main.dbef78a8.css
+  static/js/127.79e62b30.chunk.js
+  static/js/127.79e62b30.chunk.js.LICENSE.txt
+  static/js/435.72ec44bb.chunk.js
+  static/js/622.c629cbfa.chunk.js
+  static/js/874.c98c2866.chunk.js
+  static/js/main.63a73984.js
+  static/js/main.63a73984.js.LICENSE.txt
+
+Left out (20 files, 24.3 MB): the popup, closable, duo and iframe pages with their scripts and styles, which
+the app never opens, and files only a web server or a phone's home screen uses.
+  apple-touch-icon.png
+  asset-manifest.json
+  closable.html
+  duo.html
+  favicon-16x16.png
+  favicon-32x32.png
+  iframe.html
+  logo.svg
+  popup.html
+  robots.txt
+  serve.json
+  static/css/closable.dbef78a8.css
+  static/css/duo.e5bedf38.css
+  static/css/popup.dbef78a8.css
+  static/js/closable.a3a06161.js
+  static/js/closable.a3a06161.js.LICENSE.txt
+  static/js/duo.a92e8cb1.js
+  static/js/duo.a92e8cb1.js.LICENSE.txt
+  static/js/popup.862b54d2.js
+  static/js/popup.862b54d2.js.LICENSE.txt

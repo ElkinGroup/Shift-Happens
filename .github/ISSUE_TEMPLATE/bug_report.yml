@@ -1,0 +1,39 @@
+name: Bug report
+description: Report a problem with Shift Happens
+title: "[Bug]: "
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Shift Happens version
+      placeholder: "e.g. 1.0.0 (from About Shift Happens)"
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options:
+        - Windows 11
+        - Windows 10
+        - macOS (Apple silicon)
+        - macOS (Intel)
+    validations:
+      required: true
+  - type: input
+    id: formats
+    attributes:
+      label: Instrument / file format
+      placeholder: "e.g. Bruker 1H + edited HSQC, Mnova, Agilent OpenLab"
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the issue and steps to reproduce it.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Error message or launch log (optional)
+      description: Paste any text from Copy details or launch.log (please remove any private sample names).

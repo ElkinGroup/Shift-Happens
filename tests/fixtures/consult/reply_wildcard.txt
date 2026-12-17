@@ -1,0 +1,9 @@
+Here are the compounds that could account for what is left:
+
+```json
+{"scheme_differs": "", "structures": [
+  {"smiles": "O=C(O)c1ccccc1", "name": "Benzoic acid", "explains": "1H 8.08 m", "forms_by": "air oxidation of benzaldehyde", "confirm_by": "13C peak near 172"},
+  {"smiles": "*c1ccc(C=O)cc1", "name": "4-substituted benzaldehyde", "explains": "1H 9.95 s", "forms_by": "a substituted starting material", "confirm_by": "LC-MS"},
+  {"smiles": "CC(=O)OC", "name": "Methyl acetate", "explains": "1H 3.67 s and 2.05 s", "forms_by": "from the work-up", "confirm_by": "13C peak near 171"}
+]}
+```
