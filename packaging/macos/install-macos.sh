@@ -48,4 +48,9 @@ if [ "${SHIFT_HAPPENS_BOOTSTRAP_NO_RUN:-}" = "1" ]; then
 fi
 
 echo "Starting Shift Happens installer..."
+# Piped from curl, this script's input is the pipe. install.sh opens the app when it is done only with a
+# terminal on both ends, so it gets the Terminal window's own input where there is one.
+if [ -t 1 ] && (exec </dev/tty) 2>/dev/null; then
+  exec /bin/bash "$INSTALL_SH" </dev/tty
+fi
 exec /bin/bash "$INSTALL_SH"

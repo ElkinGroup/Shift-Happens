@@ -1,9 +1,11 @@
 """Build dist/ShiftHappens-<version>-macos-kit.zip: what a chemist downloads to install Shift Happens on a Mac.
 
 The zip holds one folder, ShiftHappens-<version>-macos-kit/, so that the Finder's Archive Utility, Safari's automatic
-unzipping and ``unzip`` all give ~/Downloads/ShiftHappens-<version>-macos-kit/. In it: "Install Shift Happens.app",
-START-HERE.html and the user guide beside it (user-guide/). The chemist double-clicks the app, after the first-open
-detour every unsigned app takes (START-HERE.html shows it).
+unzipping and ``unzip`` all give ~/Downloads/ShiftHappens-<version>-macos-kit/. In it: START-HERE.html, the user
+guide it links to (user-guide/) and, one folder down, installer/Install Shift Happens.app. The chemist opens
+START-HERE.html and pastes its one line into Terminal (install-macos.sh, which fetches this kit with curl and runs
+install.sh): nothing curl fetches is quarantined, so macOS asks nothing. The app is the other route, after the
+first-open detour every unsigned app takes (START-HERE.html shows it).
 
 The app is a plain bundle written here, with no compiled code, so a Windows computer can build it: an Info.plist, an
 executable shell script (launcher.sh) that starts window.js under /usr/bin/osascript (the progress window, which runs
@@ -44,7 +46,7 @@ sys.path.insert(0, str(REPO / "packaging" / "windows"))
 from make_delivery import (TOKEN_MEMBER, app_wheel, bridge_files, getting_started, guide_files,  # noqa: E402
                            license_files, refuse_private, update_token)
 
-APP = "Install Shift Happens.app/Contents"
+APP = "installer/Install Shift Happens.app/Contents"
 EXECUTABLE = "Install Shift Happens"
 # The app's executable, and the uninstaller's: the progress window, or Terminal when the window does not get install.sh
 # going.

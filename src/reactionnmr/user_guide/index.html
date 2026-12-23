@@ -91,24 +91,32 @@
     older macOS the installer says so in one sentence: Intel Macs made before 2017 (2018 for the MacBook Air and Mac
     mini) cannot install macOS 13.</p>
   <ol class="steps">
-    <li>Download <code>ShiftHappens-macos-kit.zip</code> from the
-      <a href="https://github.com/ElkinGroup/Shift-Happens/releases/latest">latest release on GitHub</a>. Safari unzips it into your Downloads folder; with another
-      browser, double-click the zip there. Open the folder <code>ShiftHappens-…-macos-kit</code> it makes.</li>
-    <li>Open <span class="ui">Install Shift Happens</span>. It is not signed by Apple, so macOS asks you to confirm
-      once. On macOS 13 or 14: Control-click (or right-click) it, choose <span class="ui">Open</span>, then click
-      <span class="ui">Open</span>. On macOS 15 or later: double-click it, click <span class="ui">Done</span>, then
-      in <span class="ui">System Settings</span> &gt; <span class="ui">Privacy &amp; Security</span>, under
-      <span class="ui">Security</span>, click <span class="ui">Open Anyway</span>, then <span class="ui">Open
-      Anyway</span> again with your password or Touch ID. The kit's <code>START-HERE.html</code> shows each screen.
-      <figure class="small"><a href="images/mac-open-anyway.svg" title="Open the picture at full size"><img src="images/mac-open-anyway.svg" alt="Mock-up of System Settings, Privacy and Security: Install Shift Happens was blocked; click Open Anyway"></a></figure></li>
-    <li>Wait. The installer's window shows each step with a progress bar, the speed and the time left; it downloads
+    <li>Open Terminal: press <kbd>Command</kbd>-<kbd>Space</kbd>, type <code>Terminal</code> and press
+      <kbd>Return</kbd>.</li>
+    <li>Paste this line and press <kbd>Return</kbd>:
+      <pre><code>curl -fsSL https://github.com/ElkinGroup/Shift-Happens/releases/latest/download/install-macos.sh | bash</code></pre>
+      It downloads the installer from the
+      <a href="https://github.com/ElkinGroup/Shift-Happens/releases/latest">latest release on GitHub</a>, checks its
+      SHA-256 and runs it. Nothing fetched this way is held by macOS, so there is no warning to confirm.</li>
+    <li>Wait. Terminal names each step; it downloads
       about 1.5 GB (its own Python and the prediction models) in 10 to 60 minutes, longer on an older Intel Mac or a
-      slow connection. It needs no administrator password, and the Mac stays awake meanwhile.
-      <figure class="small"><a href="images/mac-installer-window.svg" title="Open the picture at full size"><img src="images/mac-installer-window.svg" alt="Mock-up of the installer's window: Step 4 of 5, a progress bar, megabytes, speed, time left and Cancel"></a></figure></li>
+      slow connection. It needs no administrator password. Leave the Terminal window open until it says Shift
+      Happens is installed.</li>
     <li>When it is done, Shift Happens opens by itself, with no further warning. Next time, open the app from the
       Applications folder in your home folder (in Finder: <span class="ui">Go → Home</span>, then Applications), or press
       <kbd>Command</kbd>-<kbd>Space</kbd> and type <code>Shift Happens</code>.</li>
   </ol>
+  <p>The other way is the kit: download <code>ShiftHappens-macos-kit.zip</code> from the same release and unzip it
+    (Safari does so by itself). Its <code>START-HERE.html</code> gives the same line with a button that copies it.
+    Its folder <code>installer</code> holds <span class="ui">Install Shift Happens</span>, which installs from a
+    window with a progress bar. That app is not signed by Apple, so macOS asks you to confirm once. On macOS 13 or
+    14: Control-click (or right-click) it, choose <span class="ui">Open</span>, then click
+    <span class="ui">Open</span>. On macOS 15 or later: double-click it, click <span class="ui">Done</span>, then
+    in <span class="ui">System Settings</span> &gt; <span class="ui">Privacy &amp; Security</span>, under
+    <span class="ui">Security</span>, click <span class="ui">Open Anyway</span>, then <span class="ui">Open
+    Anyway</span> again with your password or Touch ID. <code>START-HERE.html</code> shows each screen.</p>
+  <figure class="small"><a href="images/mac-open-anyway.svg" title="Open the picture at full size"><img src="images/mac-open-anyway.svg" alt="Mock-up of System Settings, Privacy and Security: Install Shift Happens was blocked; click Open Anyway"></a></figure>
+  <figure class="small"><a href="images/mac-installer-window.svg" title="Open the picture at full size"><img src="images/mac-installer-window.svg" alt="Mock-up of the installer's window: Step 4 of 5, a progress bar, megabytes, speed, time left and Cancel"></a></figure>
   <p>Downloads that drop resume where they stopped, and each step is tried again by itself before the window reports a
     failure, in one sentence, with <span class="ui">Try again</span> (it carries on from there) and
     <span class="ui">Copy details</span>. Updates are installed by the app itself (<span class="ui">Update now</span>

@@ -29,13 +29,13 @@ TOKEN_MEMBER = "update-token"     # a kit's one place for the update token (make
 def token_allowed(where: str) -> bool:
     """Whether a GitHub token may be at ``where``: only a kit's own ``update-token``, a member one folder inside a zip
     (``kit.zip!ShiftHappens-.../update-token``) or, in the Mac kit, in its installer app's resources
-    (``kit.zip!ShiftHappens-.../Install Shift Happens.app/Contents/Resources/update-token``); never in its wheel, a
+    (``kit.zip!ShiftHappens-.../installer/Install Shift Happens.app/Contents/Resources/update-token``); never in its wheel, a
     loose file or a tracked one."""
     parts = where.split("!")
     if len(parts) != 2 or not parts[0].lower().endswith(".zip") or "/" not in parts[1]:
         return False
     inside = parts[1].split("/", 1)[-1]
-    return inside in (TOKEN_MEMBER, f"Install Shift Happens.app/Contents/Resources/{TOKEN_MEMBER}")
+    return inside in (TOKEN_MEMBER, f"installer/Install Shift Happens.app/Contents/Resources/{TOKEN_MEMBER}")
 
 
 def private_names():

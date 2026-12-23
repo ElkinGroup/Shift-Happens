@@ -147,7 +147,7 @@ def test_kit_holds_the_installer_and_its_files(tmp_path):
     kit = make_kit(tmp_path / "out", tmp_path / "token.txt")
     version = kit.name.removeprefix("ShiftHappens-").removesuffix("-macos-kit.zip")
     top = f"ShiftHappens-{version}-macos-kit/"
-    contents = "Install Shift Happens.app/Contents/"
+    contents = "installer/Install Shift Happens.app/Contents/"
     resources = contents + "Resources/"
     with zipfile.ZipFile(kit) as archive:
         members = {info.filename: info for info in archive.infolist()}
@@ -193,6 +193,10 @@ def test_kit_holds_the_installer_and_its_files(tmp_path):
         guide = archive.read(top + "START-HERE.html").decode()
         assert f"ShiftHappens-{version}-macos-kit" in guide and "Install Shift Happens" in guide
         assert "Open Anyway" in guide and "Get-FileHash" not in guide
+        # the page leads with the Terminal line; the app, one folder down, is the other way
+        assert guide.index("releases/latest/download/install-macos.sh | bash") < guide.index("Open Anyway")
+        # the page leads with the Terminal line; the app, one folder down, is the other way
+        assert guide.index("releases/latest/download/install-macos.sh | bash") < guide.index("Open Anyway")
         assert archive.read(top + resources + "licenses/LICENSE.txt") == (REPO / "LICENSE").read_bytes()
         with zipfile.ZipFile(io.BytesIO(archive.read(top + resources + f"reactionnmr_bridge-{version}-py3-none-any.whl"))) as wheel:
             assert "reactionnmr/__main__.py" in wheel.namelist()
