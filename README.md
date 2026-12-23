@@ -6,20 +6,27 @@ Drop in your raw spectra and reaction scheme. Shift Happens enumerates plausible
 
 ## Download & Install
 
-Download the `.zip` installer (~54 MB, no administrator rights required) from the [latest release](../../releases/latest):
+No administrator rights are required. The installer downloads Python, packages, and local shift-prediction models (~1.3 GB) into your user folder, verifies SHA-256 checksums, and opens the app.
 
-| Platform | File |
-|---|---|
-| Windows 10 / 11 (64-bit) | `ShiftHappens-windows-kit.zip` |
-| macOS (Apple silicon 14+ or Intel 13.3+) | `ShiftHappens-macos-kit.zip` |
+### macOS (Apple silicon 14+ or Intel 13.3+)
 
-1. Unzip the kit and open **Install Shift Happens**.
-2. Because the installer is unsigned, confirm the one-time OS prompt (step-by-step clicks: [Install guide](docs/install.md)).
-3. The installer downloads Python, packages, and local shift-prediction models (~1.3 GB) into your user folder, verifies SHA-256 checksums, and opens the app.
+Install from Terminal. Open Terminal (`Cmd+Space`, type `Terminal`, press Return), paste this line, and press Return:
 
-*Optional terminal one-liners (skip unsigned-installer prompts; verify SHA-256):*
-- **Windows (PowerShell):** `irm https://github.com/ElkinGroup/Shift-Happens/releases/latest/download/install-windows.ps1 | iex`
-- **macOS (Terminal):** `curl -fsSL https://github.com/ElkinGroup/Shift-Happens/releases/latest/download/install-macos.sh | bash`
+```bash
+curl -fsSL https://github.com/ElkinGroup/Shift-Happens/releases/latest/download/install-macos.sh | bash
+```
+
+Leave the Terminal window open until it says Shift Happens is installed. The app then opens by itself and is in `~/Applications`.
+
+### Windows 10 / 11 (64-bit)
+
+1. Download `ShiftHappens-windows-kit.zip` (~54 MB) from the [latest release](../../releases/latest).
+2. Unzip the kit and open **Install Shift Happens**.
+3. Because the installer is unsigned, confirm the one-time Windows prompt: **More info** → **Run anyway**.
+
+*Or from PowerShell (no prompt; verifies SHA-256):* `irm https://github.com/ElkinGroup/Shift-Happens/releases/latest/download/install-windows.ps1 | iex`
+
+Step-by-step clicks, and the `ShiftHappens-macos-kit.zip` download as an alternative on a Mac: [Install guide](docs/install.md).
 
 ## First Steps
 

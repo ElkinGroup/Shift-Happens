@@ -153,7 +153,7 @@ def publish(notes: str = "", repository: str = "", output: Path | None = None, d
             refuse_private(target)
             files.append(target)
     sums = output / "SHA256SUMS.txt"
-    sums.write_text("".join(f"{digest(path)}  {path.name}\n" for path in files), encoding="utf-8")
+    sums.write_text("".join(f"{digest(path)}  {path.name}\n" for path in files), encoding="utf-8", newline="\n")
     files.append(sums)
     command = ["gh", "release", "create", f"v{version}", *map(str, files), "--repo", repository,
                "--title", f"Shift Happens {version}", "--notes", notes, "--latest"]
